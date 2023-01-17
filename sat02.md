@@ -522,7 +522,7 @@ Es buena idea indicar el el archivo /etc/hosts
 <br>**\<IP\> \<FQDN Satellite\> \<Short name Satellite\>**
 <br>**NOTA: Utilizar las ips y nombres dns asignados**
 ```
-192.168.0.151 server01.opennova.pe server01
+192.168.100.11 server01.opennova.pe server01
 ```
 
 Instalar paquetes necesarios para su administracion
