@@ -15,6 +15,12 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 
 <h2>Tabla de contenidos</h2>
 <h3> Sesión 01
+<br><a href="rhel01">- Introducción a Red Hat Satellite
+<br><a href="rhel02">- Introducción a Red Hat Satellite
+<br><a href="rhel03">- Introducción a Red Hat Satellite
+<br><a href="rhel04">- Introducción a Red Hat Satellite
+<br><a href="rhel05">- Introducción a Red Hat Satellite
+<h3> Sesión 01
 <br><a href="sat01">- Introducción a Red Hat Satellite
 <br><a href="sat02">- Entendimiento y visualización del proceso de instalación</a>
 <br><a href="sat03">- Navegación por la UI de Red Hat Satellite y conocimiento de sus componentes</a>
