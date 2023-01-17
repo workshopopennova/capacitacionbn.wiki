@@ -159,13 +159,13 @@ rhel82-BaseOS                                                         RHEL82 Bas
 [root@nova ~]# cat /etc/yum.repos.d/rhel83.repo
 [rhel83-BaseOS]
 name=RHEL83 BaseOS Local Repository
-baseurl=ftp:///192.168.100.110/rhel8/BaseOS
+baseurl=ftp:///192.168.100.203/rhel8/BaseOS
 enabled=1
 gpgecheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 [rhel83-AppStream]
 name=RHEL82 AppStream Local Repository
-baseurl=ftp:///192.168.100.110/rhel8/AppStream
+baseurl=ftp:///192.168.100.203/rhel8/AppStream
 enabled=1
 gpgecheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
@@ -204,13 +204,13 @@ Solución:
 ```
 [rhel83-BaseOS]
 name=RHEL83 BaseOS Local Repository
-baseurl=ftp:///192.168.100.110/rhel8/BaseOS
+baseurl=ftp:///192.168.100.203/rhel8/BaseOS
 enabled=1
 gpgecheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 [rhel83-AppStream]
 name=RHEL82 AppStream Local Repository
-baseurl=ftp:///192.168.100.110/rhel8/AppStream
+baseurl=ftp:///192.168.100.203/rhel8/AppStream
 enabled=1
 gpgecheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
