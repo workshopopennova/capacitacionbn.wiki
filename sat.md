@@ -15,7 +15,7 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 
 <h2>Tabla de contenidos</h2>
 <h3> Sesión 01
-<br><a href="rhel01">- Introducción a Red Hat Satellite
+<br><a href="rhel01">- Sistema de archivos linux
 <br><a href="rhel02">- Introducción a Red Hat Satellite
 <br><a href="rhel03">- Introducción a Red Hat Satellite
 <br><a href="rhel04">- Introducción a Red Hat Satellite
