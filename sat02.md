@@ -528,8 +528,12 @@ Es buena idea indicar el el archivo /etc/hosts
 Instalar paquetes necesarios para su administracion
 ```
 [root@satellite ~]# yum install sos wget git net-tools vim mlocate chrony screen bash-completion selinux-policy -y
-[root@satellite ~]# systemctl start chronyd
+[root@satellite ~]# vi /etc/chrony.conf
+server 192.168.100.200 iburst
+[root@satellite ~]# systemctl restart chronyd
 [root@satellite ~]# systemctl enable chronyd
+[root@satellite ~]# chronyc sources
+
 ```
 
 ```
