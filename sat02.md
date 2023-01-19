@@ -680,7 +680,7 @@ Hacer una revision de salud de Red Hat Satellite
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat202-1.png?raw=true"width="800" height="400"></p>
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat203-1.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat203-11.png?raw=true"width="800" height="400"></p>
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat204-1.png?raw=true"width="800" height="400"></p>
 
