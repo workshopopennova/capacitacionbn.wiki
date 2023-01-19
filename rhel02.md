@@ -195,7 +195,7 @@ Modificar como sigue:
  43 #PubkeyAuthentication yes
 /LoginGraceTime       
 ```
-3. Modificar la directiva #ListenAddress 0.0.0.0 a ListenAddress <ipv4_asignada> utilizando el modo de ejecución :%s/\<old\>/\<new\>/g
+3. Modificar la directiva #ListenAddress 0.0.0.0 a ListenAddress <ipv4_asignada> utilizando el modo de ejecución :%s/\<old\>/\<new\>/g. Reemplazar la ip asignada 192.168.100.X por el numero correspondiente indicado en el curso.
 ```
 [root@nova ~]# vim sshd_config_template
 #Port 22
@@ -233,7 +233,7 @@ Validar resultado:
 ...
 #Port 22
 #AddressFamily any
-ListenAddress 192.168.0.110
+ListenAddress 192.168.100.X
 #ListenAddress ::
 ...
 ```
