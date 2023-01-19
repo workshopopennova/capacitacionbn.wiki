@@ -225,7 +225,7 @@ SyslogFacility AUTHPRIV
 #MaxSessions 10
 
 #PubkeyAuthentication yes
-:%s/#ListenAddress 0.0.0.0/ListenAddress 192.168.0.110/g
+:%s/#ListenAddress 0.0.0.0/ListenAddress 192.168.100.27/g
 ```
 Validar resultado:
 
@@ -233,7 +233,7 @@ Validar resultado:
 ...
 #Port 22
 #AddressFamily any
-ListenAddress 192.168.100.X
+ListenAddress 192.168.100.27
 #ListenAddress ::
 ...
 ```
