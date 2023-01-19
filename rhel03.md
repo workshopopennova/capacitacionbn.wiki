@@ -89,8 +89,9 @@ Enabled:   1
 [root@nova ~]# yum clean all
 [root@nova ~]# yum repolist
 [root@satellite ~]# yum repolist
-repo id                                          repo name                                                                            status
-rhel-7-server-rpms/7Server/x86_64                Red Hat Enterprise Linux 7 Server (RPMs)                                             172+29,253
+repo id                                               repo name
+rhel-8-for-x86_64-appstream-rpms                      Red Hat Enterprise Linux 8 for x86_64 - AppStream (RPMs)
+rhel-8-for-x86_64-baseos-rpms                         Red Hat Enterprise Linux 8 for x86_64 - BaseOS (RPMs)
 ```
 
 **Quitar registros de un sistema**
