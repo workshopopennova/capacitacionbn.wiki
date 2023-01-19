@@ -458,6 +458,8 @@ Solución:
 [root@server08 ~]# chage -m 2 -M 60 -W 10 -I 7 -E 2023-12-31 jonas
 [root@server08 ~]# chage -m 2 -M 60 -W 10 -I 7 -E 2023-12-31 martha
 [root@server08 ~]# chage -m 2 -M 60 -W 10 -I 7 -E 2023-12-31 claudia
+```
+```
 [root@server08 ~]# chage -l jonas
 Last password change                                    : Jan 19, 2023
 Password expires                                        : Mar 20, 2023
@@ -466,6 +468,8 @@ Account expires                                         : Dec 31, 2023
 Minimum number of days between password change          : 2
 Maximum number of days between password change          : 60
 Number of days of warning before password expires       : 10
+```
+```
 [root@server08 ~]# chage -l martha
 Last password change                                    : Jan 19, 2023
 Password expires                                        : Mar 20, 2023
@@ -474,6 +478,8 @@ Account expires                                         : Dec 31, 2023
 Minimum number of days between password change          : 2
 Maximum number of days between password change          : 60
 Number of days of warning before password expires       : 10
+```
+```
 [root@server08 ~]# chage -l claudia
 Last password change                                    : Jan 19, 2023
 Password expires                                        : Mar 20, 2023
