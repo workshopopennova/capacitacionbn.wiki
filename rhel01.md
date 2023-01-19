@@ -156,6 +156,9 @@ brw-rw----. 1 root disk 8, 2 Feb  5 22:48 /dev/sda2
 ```
 [root@nova ~]# ls -l /var/log/messages
 -rw-------. 1 root root 722571 Feb  6 14:04 /var/log/messages
+```
+
+```
 [root@nova ~]# ls -l /var/log/secure
 -rw-------. 1 root root 6546 Feb  6 13:51 /var/log/secure
 ```
@@ -164,6 +167,9 @@ brw-rw----. 1 root disk 8, 2 Feb  5 22:48 /dev/sda2
 [root@nova /]# ls -l /boot/vmlinuz-*
 -rwxr-xr-x. 1 root root 9514352 Jan 16 17:46 /boot/vmlinuz-0-rescue-f8ac68383da945698bed9b8dda74937e
 -rwxr-xr-x. 1 root root 9514352 Sep 23  2020 /boot/vmlinuz-4.18.0-240.el8.x86_64
+```
+
+```
 [root@nova /]# ls -l /boot/initramfs-*
 -rw-------. 1 root root 77660387 Jan 16 17:46 /boot/initramfs-0-rescue-f8ac68383da945698bed9b8dda74937e.img
 -rw-------. 1 root root 34220114 Jan 16 17:48 /boot/initramfs-4.18.0-240.el8.x86_64.img
