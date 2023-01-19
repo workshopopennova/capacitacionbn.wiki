@@ -123,7 +123,7 @@ Solución:
 
 1. Editar el archivo sshd_config_template ubicado en el home del usuario root, entre al archive y coloque el modo de numeración de linea.
 ```
-[root@nova ~]# cp /etc/ssh/sshd_config /home/sshd_config_template
+[root@nova ~]# cp /etc/ssh/sshd_config /root/sshd_config_template
 [root@nova ~]# vim sshd_config_template
 #       $OpenBSD: sshd_config,v 1.100 2016/08/15 12:32:04 naddy Exp $
 
