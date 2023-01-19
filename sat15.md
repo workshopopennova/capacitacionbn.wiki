@@ -181,9 +181,9 @@ En el tab **Plantilla** colocar la siguiente información:
 
 * Plantilla de trabajo|Nombre: **Backup etc directory**
 
-Descargar el siguiente script [ftp://192.168.10.124/bash/backup.sh](ftp://192.168.10.124/bash/backup.sh) a su estación cliente e inspeccionar.
+Descargar el siguiente script [ftp://192.168.100.203/bash/backup.sh](ftp://192.168.100.203/bash/backup.sh) a su estación cliente e inspeccionar.
 ```
-# wget ftp://192.168.10.124/bash/backup.sh
+# wget ftp://192.168.100.203/bash/backup.sh
 ```
 
 * Dentro del **editor** colocar el contenido del **script backup.sh**
