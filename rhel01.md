@@ -147,11 +147,15 @@ brw-rw----. 1 root disk 8, 1 Feb  5 22:48 /dev/sda1
 brw-rw----. 1 root disk 8, 2 Feb  5 22:48 /dev/sda2
 ```
 
-2. Identificar la ruta donde se encuentra el archivo de configuración del servicio SSH.
+2. Identificar la ruta donde se encuentra el archivo de configuración del servicio SSH y examinarlo.
 ```
 [root@nova ~]# ls -l  /etc/ssh/sshd_config
 -rw-------. 1 root root 4269 Feb  6 14:03 /etc/ssh/sshd_config
 ```
+```
+[root@nova ~]# cat /etc/ssh/sshd_config
+```
+
 3. Identificar la ruta donde se encuentran los archivos de log: messages y secure.
 ```
 [root@nova ~]# ls -l /var/log/messages
