@@ -282,7 +282,7 @@ Pista
 * Plantilla de trabajo: **Run Command - Ansible Default**
 * command: **rpm -qa | grep -e net-tools -e bind-utils -e sos -e tree -e vim -e tmux -e lsof**
 
-<br>6. Utilizando el contenido del script ubicado en ftp://192.168.10.124/bash/backup.sh crear una plantilla de trabajo que tenga la siguiente información:
+<br>6. Utilizando el contenido del script ubicado en ftp://192.168.100.203/bash/backup.sh crear una plantilla de trabajo que tenga la siguiente información:
 
 Pista:
 Tab Plantilla
