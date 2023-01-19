@@ -91,6 +91,16 @@ El **UID 1000+** es el rango disponible para su asignación a **usuarios regular
 ```
 [root@nova ~]# echo "redhat" | passwd --stdin operador1001
 ```
+<br>Tambien se puede asignar contraseña al usuario operador1001 de esta manera
+```
+[root@nova ~]# passwd operador1001
+Changing password for user operador1001.
+New password: 
+BAD PASSWORD: The password is shorter than 8 characters
+Retype new password: 
+passwd: all authentication tokens updated successfully.
+```
+
 <br>Verificador los datos de uid,gid y grupos primarios y secundarios asociados a la cuenta
 ```
 [root@nova ~]# id operador1001
