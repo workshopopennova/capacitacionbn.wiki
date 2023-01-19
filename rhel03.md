@@ -223,6 +223,7 @@ Solución:
 
 1. Configurar un repositorio local con la iso y/o url proporcionada. El nombre del repositorio deberá ser rhel83.repo y deberá contener las directivas de configuración para los repositorios BaseOS y AppStream.
 ```
+[root@nova ~]# vim /etc/yum.repos.d/rhel83.repo
 [rhel83-BaseOS]
 name=RHEL83 BaseOS Local Repository
 baseurl=ftp:///192.168.100.203/rhel8/BaseOS
