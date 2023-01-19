@@ -404,7 +404,7 @@ Solución:
 ```
 [root@nova ~]# tar -Jcvf /root/etc.tar.xz /etc
 ```
-7. Crear un sosreport para atención del caso de soporte 1000203040. Una vez creado desempaquetar e inspeccionar.
+7. Crear un sosreport para atención del caso de soporte 1000203040. Una vez creado desempaquetar e inspeccionar. La informacion mostrada puede ser diferente que en su ambiente  ya que cuenta con un cliente con nombre diferente.
 ```
 [root@nova tmp]# sosreport
 
@@ -433,6 +433,8 @@ Press ENTER to continue, or CTRL-C to quit.
 Please enter the case id that you are generating this report for []: 1000203040
 ...
 [root@nova tmp]# cd /var/tmp
-[root@nova tmp]# tar -Jxvf sosreport-nova-1000203040-2020-08-25-evmdnig.tar.xz
-[root@nova tmp]# cd sosreport-nova-1000203040-2020-08-25-evmdnig
+[root@nova tmp]# ls -l sosreport-client0*
+[root@nova tmp]# tar -Jxvf sosreport-client07-1000203040-2023-01-19-xvfwwcs.tar.xz
+[root@nova tmp]# cd sosreport-client07-1000203040-2023-01-19-xvfwwcs/
+[root@nova tmp]# ls -l
 ```
