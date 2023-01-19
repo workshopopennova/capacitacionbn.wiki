@@ -156,16 +156,23 @@ brw-rw----. 1 root disk 8, 2 Feb  5 22:48 /dev/sda2
 [root@nova ~]# cat /etc/ssh/sshd_config
 ```
 
-3. Identificar la ruta donde se encuentran los archivos de log: messages y secure.
+3. Identificar la ruta donde se encuentran los archivos de log: messages y secure. Luego examinarlos.
 ```
 [root@nova ~]# ls -l /var/log/messages
 -rw-------. 1 root root 722571 Feb  6 14:04 /var/log/messages
+```
+```
+[root@nova ~]# cat var/log/messages
 ```
 
 ```
 [root@nova ~]# ls -l /var/log/secure
 -rw-------. 1 root root 6546 Feb  6 13:51 /var/log/secure
 ```
+```
+[root@nova ~]# cat /var/log/secure
+```
+
 4. Identificar la ruta donde se encuentran los archivos de booteo: vmlinuz y initramfs.
 ```
 [root@nova /]# ls -l /boot/vmlinuz-*
