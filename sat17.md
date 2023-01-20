@@ -167,7 +167,7 @@ Nos aseguramos que los parámetros de puppet del cliente estén configurados
 En Clases de Puppet añadimos nuestro grupo de configuracion
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1510.png?raw=true"></p>
 
-Aceptamos la configuración y volvemos a ingresar a Editar, ahora vamos a la sección de Parámetros y sobrescribimos los parámetros para que el servidor CHRONY sea <strong>192.168.10.120</strong> o <strong>idm.opennova.pe</strong> y el servicio en <strong>true</strong>
+Aceptamos la configuración y volvemos a ingresar a Editar, ahora vamos a la sección de Parámetros y sobrescribimos los parámetros para que el servidor CHRONY sea <strong>192.168.100.200</strong> o <strong>idm.opennova.pe</strong> y el servicio en <strong>true</strong>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1511.png?raw=true"></p>
 
 En el cliente satellite ejecutamos el comando del verificacion del agente y analizamos la salida
@@ -186,13 +186,13 @@ Ahora validamos los servicios de chrony con
 Active: active (running)
 
 # cat /etc/chrony.conf | grep server
-server 192.168.10.120 iburst
+server 192.168.100.200 iburst
 ```
 
 ## Laboratorio 01</strong></h3>
 <br>- Con lo aprendido sobre clases de puppet implemente un nuevo grupo llamado CONFIG-<strong>Nro de Alumno</strong>-CHRONYD el cual debera permitir la customizacion del servicio chrony en el cliente
 <br>- Active el cliente puppet de su cliente RHEL8 para que reciba configuraciones del servidor satellite.opennova.pe
-<br>- Envie los parametros de servidor ntp <strong>192.168.10.120</strong> y el servicio habilitado
+<br>- Envie los parametros de servidor ntp <strong>192.168.100.200</strong> y el servicio habilitado
 <br>- El instructor ya habilito la clase chrony para que pueda ejecutar la configuración
 
 
