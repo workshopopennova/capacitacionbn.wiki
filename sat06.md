@@ -585,4 +585,5 @@ Solucion:
 ```
 <br> Asociar el rol Database Admins al usuario dbauser
 ```
+[root@satellite ~]# hammer user add-role --role 'Database Admins' --login 'dbauser'
 ```
