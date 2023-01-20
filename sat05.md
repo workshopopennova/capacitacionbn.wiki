@@ -232,7 +232,7 @@ Service Levels:
 <br>Descripción: **'Sede Principal'**
 <br>**Asociar la Ubicación Panamá a la Organización Aplicaciones**
 <br>
-### 2. Crear una Organización y Ubicación utilizando la CLI hammer.**
+### **2. Crear una Organización y Ubicación utilizando la CLI hammer**
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Cajeros**
 <br>Label: **caj**
@@ -242,12 +242,18 @@ Service Levels:
 ```
 [root@satellite ~]# hammer organization create  --name Cajeros --label caj--description 'Servidores de la Organización Cajeros'
 ```
-<br>
 <br>**Crear una Ubicación con los siguiente datos:**
 <br>Nombre: **Lima** 
 <br>Descripción: **'Sede Sucursal'**
-<br>
+<br>Solucion:
+```
+[root@satellite ~]# hammer location create --name 'Lima' --description 'Sede Sucursal'
+```
 <br>**Asociar la Ubicación Lima a la Organización Cajeros**
+<br>Solucion:
+```
+[root@satellite ~]# hammer organization add-location --name Cajeros --location 'Lima'
+```
 
 <br>Utilizar la demostración previa como solucionario para este laboratorio. 
 <br>Si tiene dudas o consultas escriba a los instructores a cargo por el chat.
