@@ -550,6 +550,11 @@ User role [Oracle Database Admins] deleted.
 <br> Verificar: redhat
 <br> Habilitar al usuario como Administrador de Satellite.
 
+Solucion:
+```
+[root@satellite ~]# hammer user create --login dbauser --firstname "Administrador" --lastname "Base de Datos" --mail dbauser@redhat.com --password redhat --auth-source 'Internal'
+```
+
 <br>**Crear una grupo de usuarios con los siguiente datos:**
 <br>Nombre: **dbas_admins**
 <br> Asociar el usuario dbasuser al grupo dbas_admins
