@@ -225,6 +225,7 @@ Service Levels:
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Aplicaciones**
 <br>Label: **apps**
+<br>Descripción: **'Servidores del área de aplicaciones'** 
 <br>
 <br>**Crear una Ubicación con los siguiente datos:**
 <br>Nombre: **Panama**
@@ -236,6 +237,11 @@ Service Levels:
 <br>Nombre: **Cajeros**
 <br>Label: **caj**
 <br>Descripción: **'Servidores de la Organización Cajeros'** 
+<br>
+<br>Solucion:
+```
+[root@satellite ~]# hammer organization create  --name Cajeros --label caj--description 'Servidores de la Organización Cajeros'
+```
 <br>
 <br>**Crear una Ubicación con los siguiente datos:**
 <br>Nombre: **Lima** 
