@@ -278,7 +278,9 @@ Modificamos el parametro de acceso remoto como root de yes a no
 Aplicamos los cambios en el sistema cliente
 <br>`# puppet agent --test `
 
-Intentemos crear una nueva session SSH con el usuario root, en caso de no poder crearla el ejercicio es correcto, podemos regresar a la configuracion ingresar al servidor con el usuario remote
+Intentemos crear una nueva session SSH con el usuario root, en caso de no poder crearla el ejercicio es correcto, podemos regresar a la configuracion ingresar al servidor con el usuario remote.
+
+Al final del ejercicio, regresar el permitrootlogin a yes para continuar con los ejercicios posteriores
 
 
 
