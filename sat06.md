@@ -583,3 +583,6 @@ Solucion:
 ```
 [root@satellite ~]# hammer filter create --permissions 'view_lifecycle_environments,create_lifecycle_environments,destroy_lifecycle_environments,edit_lifecycle_environments' --role 'Database Admins'
 ```
+<br> Asociar el rol Database Admins al usuario dbauser
+```
+```
