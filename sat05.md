@@ -240,7 +240,7 @@ Service Levels:
 <br>
 <br>Solucion:
 ```
-[root@satellite ~]# hammer organization create  --name Cajeros --label caj--description 'Servidores de la Organización Cajeros'
+[root@satellite ~]# hammer organization create  --name Cajeros --label caj --description 'Servidores de la Organización Cajeros'
 ```
 <br>**Crear una Ubicación con los siguiente datos:**
 <br>Nombre: **Lima** 
