@@ -511,54 +511,57 @@ Borrar el rol 'Oracle Database Admins'
 [root@satellite ~]# hammer role delete --name 'Oracle Database Admins'
 User role [Oracle Database Admins] deleted.
 ```
-
 # Laboratorio de la Unidad
 <br>El siguiente laboratorio se realizara en el servidor Satellite instalado en el capitulo anterior
-<br>
 ### <br>**1. Crear un usuario, grupo y rol utilizando la GUI**
 <br>**Crear una usuario con los siguiente datos:**
-<br> Login: **appsuser** 
-<br> Nombre: Administrador
-<br> Apellido: Aplicaciones
-<br> Correo: appsuser@redhat.com
-<br> Autorizado por: INTERNAL
-<br> Contraseña: redhat
-<br> Verificar: redhat
-<br> Habilitar al usuario como Administrador de Satellite.
+<br>
+<br>**-** Login: **appsuser** 
+<br>**-** Nombre: Administrador
+<br>**-** Apellido: Aplicaciones
+<br>**-** Correo: appsuser@redhat.com
+<br>**-** Autorizado por: INTERNAL
+<br>**-** Contraseña: redhat
+<br>**-** Verificar: redhat
+<br>**-** Habilitar al usuario como Administrador de Satellite.
 
 <br>**Crear un grupo de usuarios con los siguiente datos:**
-<br>Nombre: **apps_admins**
-<br> Asociar el usuario appsuser al grupo apps_admins
-<br> Marcar al grupo como administrador
+<br>
+<br>**-** Nombre: **apps_admins**
+<br>**-** Asociar el usuario appsuser al grupo apps_admins
+<br>**-** Marcar al grupo como administrador
 <br> 
 
 <br>**Crear un rol con los siguiente datos:**
-<br> Nombre: **Application Admins**
-<br> Ubicacion y Organizacion: Default Location, Default Organization
-<br> Aplicar el filtro de access_dashboard
-<br> Asociar el rol al usuario appsuser 
+<br>
+<br>**-** Nombre: **Application Admins**
+<br>**-** Ubicacion y Organizacion: Default Location, Default Organization
+<br>**-** Aplicar el filtro de access_dashboard
+<br>**-** Asociar el rol al usuario appsuser 
 <br>
 
 ### 2. Crear un usuario, grupo y rol utilizando la CLI hammer.
 <br>**Crear un usuario con los siguiente datos:**
-<br> Login: **dbasuser** 
-<br> Nombre: Administrador
-<br> Apellido: Base de Datos
-<br> Correo: dbauser@redhat.com
-<br> Autorizado por: INTERNAL
-<br> Contraseña: redhat
-<br> Verificar: redhat
-<br> Habilitar al usuario como Administrador de Satellite.
+<br>
+<br> **-** Login: **dbasuser** 
+<br> **-** Nombre: Administrador
+<br> **-** Apellido: Base de Datos
+<br> **-** Correo: dbauser@redhat.com
+<br> **-** Autorizado por: INTERNAL
+<br> **-** Contraseña: redhat
+<br> **-** Verificar: redhat
+<br> **-** Habilitar al usuario como Administrador de Satellite.
 
-Solucion:
+<br>Solucion:
 ```
 [root@satellite ~]# hammer user create --login dbauser --firstname "Administrador" --lastname "Base de Datos" --mail dbauser@redhat.com --password redhat --auth-source 'Internal'
 ```
 
 <br>**Crear un grupo de usuarios con los siguiente datos:**
-<br>Nombre: **dbas_admins**
-<br> Asociar el usuario dbasuser al grupo dbas_admins
-<br> Marcar al grupo como administrador
+<br>
+<br>**-** Nombre: **dbas_admins**
+<br>**-** Asociar el usuario dbasuser al grupo dbas_admins
+<br>**-** Marcar al grupo como administrador
 <br> 
 Solucion:
 ```
@@ -566,10 +569,11 @@ Solucion:
 ```
 
 <br>**Crear un rol con los siguiente datos:**
-<br> Nombre: **Database Admins**
-<br> Ubicacion y Organizacion: Default Location, Default Organization
-<br> Aplicar el filtro de view_lifecycle_environments, create_lifecycle_environments, destroy_lifecycle_environments, edit_lifecycle_environments.
-<br> Asociar el rol al usuario dbasuser 
+<br>
+<br>**-** Nombre: **Database Admins**
+<br>**-** Ubicacion y Organizacion: Default Location, Default Organization
+<br>**-** Aplicar el filtro de view_lifecycle_environments, create_lifecycle_environments, destroy_lifecycle_environments, edit_lifecycle_environments.
+<br>**-** Asociar el rol al usuario dbasuser 
 <br>
 
 <br>Solucion:
