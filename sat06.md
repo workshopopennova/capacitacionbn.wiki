@@ -568,6 +568,13 @@ Solucion:
 <br>**Crear un rol con los siguiente datos:**
 <br> Nombre: **Database Admins**
 <br> Ubicacion y Organizacion: Default Location, Default Organization
-<br> Aplicar el filtro de view_lifecycle_environments y create_lifecycle_environments
+<br> Aplicar el filtro de view_lifecycle_environments, create_lifecycle_environments, destroy_lifecycle_environments, edit_lifecycle_environments.
 <br> Asociar el rol al usuario dbasuser 
 <br>
+Solucion:
+```
+[root@satellite ~]# hammer role create --name 'Database Admins' --organization 'Default Organization' --location 'Default Location'
+```
+```
+[root@satellite ~]# hammer filter create --permissions 'view_lifecycle_environments,create_lifecycle_environments,destroy_lifecycle_environments,edit_lifecycle_environments' --role 'Database Admins'
+```
