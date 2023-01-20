@@ -568,6 +568,6 @@ Solucion:
 <br>**Crear un rol con los siguiente datos:**
 <br> Nombre: **Database Admins**
 <br> Ubicacion y Organizacion: Default Location, Default Organization
-<br> Aplicar el filtro de access_dashboard
+<br> Aplicar el filtro de view_lifecycle_environments y create_lifecycle_environments
 <br> Asociar el rol al usuario dbasuser 
 <br>
