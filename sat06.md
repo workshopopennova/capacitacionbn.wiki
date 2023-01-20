@@ -523,6 +523,7 @@ User role [Oracle Database Admins] deleted.
 <br>**-** Autorizado por: INTERNAL
 <br>**-** Contraseña: redhat
 <br>**-** Verificar: redhat
+<br>**-** Organizacion y Ubicacion: Default
 <br>**-** Habilitar al usuario como Administrador de Satellite.
 
 <br>**Crear un grupo de usuarios con los siguiente datos:**
@@ -537,7 +538,7 @@ User role [Oracle Database Admins] deleted.
 <br>**-** Nombre: **Application Admins**
 <br>**-** Ubicacion y Organizacion: Default Location, Default Organization
 <br>**-** Aplicar el filtro de access_dashboard
-<br>**-** Asociar el rol al usuario appsuser 
+<br>**-** Asociar el rol al usuario appsuser
 <br>
 
 ### 2. Crear un usuario, grupo y rol utilizando la CLI hammer.
@@ -550,11 +551,12 @@ User role [Oracle Database Admins] deleted.
 <br> **-** Autorizado por: INTERNAL
 <br> **-** Contraseña: redhat
 <br> **-** Verificar: redhat
+<br> **-** Organizacion y Ubicacion: Default
 <br> **-** Habilitar al usuario como Administrador de Satellite.
 
 <br>Solucion:
 ```
-[root@satellite ~]# hammer user create --login dbauser --firstname "Administrador" --lastname "Base de Datos" --mail dbauser@redhat.com --password redhat --auth-source 'Internal'
+[root@satellite ~]# hammer user create --login dbauser --firstname "Administrador" --lastname "Base de Datos" --mail dbauser@redhat.com --default-organization 'Default Organization' --default-location 'Default Location'--password redhat --auth-source 'Internal'
 ```
 
 <br>**Crear un grupo de usuarios con los siguiente datos:**
