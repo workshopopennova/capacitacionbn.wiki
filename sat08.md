@@ -126,7 +126,7 @@ Verificar que se encuentren los paquetes cargados
 
 # Modificación de llave de activación para producto personalizado. (Demostrativo)
 
-Para poder probar el repositorio personalizado debemos hacer un ajuste a la llave de activación "rhel8" creada en la sección anterior.
+Para poder probar el repositorio personalizado debemos hacer un ajuste a la llave de activación "rhel8" como se muestra en las imagenes. Esta llave de activacion ya cuenta con los repositorios Base y AppStream de rhel8, hay que agregarle el repositorio personalizado. Mas adelante en el entrenamiento aprendera a crear llaves de activacion.
 
 **Content >  Activation Keys**
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat824.png?raw=true"width="800" height="400"></p>
