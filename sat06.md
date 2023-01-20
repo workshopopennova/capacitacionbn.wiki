@@ -571,7 +571,9 @@ Solucion:
 <br> Aplicar el filtro de view_lifecycle_environments, create_lifecycle_environments, destroy_lifecycle_environments, edit_lifecycle_environments.
 <br> Asociar el rol al usuario dbasuser 
 <br>
-Solucion:
+
+<br>Solucion:
+<br>
 <br> Crear el Rol Database Admins
 ```
 [root@satellite ~]# hammer role create --name 'Database Admins' --organization 'Default Organization' --location 'Default Location'
