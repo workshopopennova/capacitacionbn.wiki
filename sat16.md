@@ -23,7 +23,7 @@
 
 Descargar en el servidor cliente la siguiente plantilla de ansible playbook
 ```
-# wget ftp://192.168.10.124/ansible/playbook-workshop.yml
+# wget ftp://192.168.100.203/ansible/playbook-workshop.yml
 ```
 Inspeccionar y discutir el contenido de la plantilla.
 
@@ -121,7 +121,7 @@ Banner /etc/issue
 
 Descargar en el servidor cliente la siguiente plantilla de ansible playbook
 ```
-# wget ftp://192.168.10.124/ansible/ansible-role-motd.tgz
+# wget ftp://192.168.100.203/ansible/ansible-role-motd.tgz
 # tar -zxvf ansible-role-motd.tgz
 ```
 Inspeccionar el contenido de los archivos y discutir.
@@ -292,7 +292,7 @@ Este es un ejemplo de variable enviada a través de Satellite: Bienvenido al Wor
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1076.png?raw=true">
 
 ### Laboratorio
-1. Con el contenido de ftp://192.168.10.124/ansible/playbook-workshop.yml crear una plantilla que contenga la siguiente información:
+1. Con el contenido de ftp://192.168.100.203/ansible/playbook-workshop.yml crear una plantilla que contenga la siguiente información:
 **Pista:**
 Dentro del Tab Plantilla ingresar:
 
