@@ -489,3 +489,5 @@ Minimum number of days between password change          : 2
 Maximum number of days between password change          : 60
 Number of days of warning before password expires       : 10
 ```
+
+<p><br><a href="sat">Volver al Indice</a></p>
