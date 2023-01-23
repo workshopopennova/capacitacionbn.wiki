@@ -270,3 +270,4 @@ ID     | Command line             | Date and time    | Action(s)      | Altered
 [root@nova ~]# yum history undo 4
 
 ```
+<p><br><a href="sat">Volver al Indice</a></p>
