@@ -314,3 +314,5 @@ Modificar como sigue:
 156 # possible, but leave them commented.  Uncommented options override the
 :w /root/sshd_config_template_final
 ```
+
+<p><br><a href="sat">Volver al Indice</a></p>
