@@ -228,7 +228,7 @@ Visualizar el estado de la sincronizacion de los productos
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat837.png?raw=true"width="800" height="400"></p>
 
 # Laboratorio de la Unidad: 
-**NOTA: Utilizar el recurso ftp://classroom.opennova.pe/custom_resources/ o ftp://192.168.10.124/custom_resources/ ahi encontrara la llave GPG y los paquetes de java IBM**
+**NOTA: Utilizar el recurso ftp://classroom.opennova.pe/custom_resources/ o ftp://192.168.100.203/custom_resources/ ahi encontrara la llave GPG y los paquetes de java IBM**
 
 <br>**1. Crear una credencial de nombre "CustomX GPG KEY" como se indica en la demostración, utilizar el procedimiento como referencia**
 <br> La llave gpg la podrá descargar del recurso compartido.
