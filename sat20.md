@@ -119,7 +119,7 @@ Para iniciar el despliegue, usaremos la VM deploy100+X, para acceder a esta VM p
 <br>Usuario: vmware@vsphere.local
 <br>Contraseña: RedHat123$
 
-En la vista de VMs y Templates, tendra acceso a la carpeta OPENNOVA > WORKSHOP CLARO > DEPLOY donde encontrara las VMs destinadas al capitulo, ubique sus VMs designadas (deploy100+X y deploy200+X), ud tendra los permisos de enceder apagar y revertir en el snapshop/instantanea VACIO, permisos suficientes para el desarrollo.
+En la vista de VMs y Templates, tendra acceso a la carpeta OPENNOVA > BN - SATELLITE > BN - DEPLOY donde encontrara las VMs destinadas al capitulo, ubique sus VMs designadas (deploy100+X y deploy200+X), ud tendra los permisos de enceder apagar y revertir en el snapshop/instantanea VACIO, permisos suficientes para el desarrollo.
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2773.png?raw=true">
 
 Para crear el depligue, vamos a HOST > CREAR HOST
@@ -138,7 +138,7 @@ Mantenemos la tabla de particiones Kickstar Default, ingresamos una clave de roo
 En la seccion de Intefaces editamos la interface disponible
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2779.png?raw=true">
 
-Ingresamos los datos de red de nuestro sistema donde la IP recomendada es 192.168.20.<strong>100+X</strong> donde el dato mas importante es la MAC-ADDRESS de la VM que fue destinada a este despliegue
+Ingresamos los datos de red de nuestro sistema donde la IP recomendada es 192.168.200.<strong>100+X</strong> donde el dato mas importante es la MAC-ADDRESS de la VM que fue destinada a este despliegue
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2780.png?raw=true">
 
 Enviamos la instalacion
@@ -163,7 +163,7 @@ En ese caso enviar el boton de ALT+CONTROL+DELETE
 Si en caso el error persista, retornar en el snapshot VACIO y enviar el boton ALT+CONTROL+DELETE
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2759.png?raw=true">
 
-Una vez finalizado la instalacion, conectese a su equipo clientX y desde el ejecute el comando SSH para conectarse a su equipo deployX+100
+Una vez finalizado la instalacion, conectese al servidor satelli 192.168.100.201 con el usuario remote y contraseña redhat desde el ejecute el comando SSH para conectarse a su equipo deployX+100 con el usuario root y la contraseña ingresada
 
 Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sistema
 
