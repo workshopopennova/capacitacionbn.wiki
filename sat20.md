@@ -325,7 +325,7 @@ En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+
 <br>Registre en el CV los repositorios necesarios para el despliegue del sistema RHEL 8.5
 <br>Cree una tabla de particiones similar al ejemplo presentado al instructor con el nombre Kickstar default User X
 <br>Apoyandose en la MAC-ADDRESS de su equipo deploy100+X envie la instalacion customizada
-<br>El sistema debera tener la IP 192.168.20.100+X
+<br>El sistema debera tener la IP 192.168.200.100+X
 <br>
 
 <br><strong>Despliegue el sistema deploy200+X con los siguientes requerimientos</strong>
