@@ -95,6 +95,7 @@ Nos aseguramos que se encuentren habilitados los repositorios de
 <br>Red Hat Enterprise Linux 8 for x86_64 - AppStream RPMs 8
 <br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS Kickstart 8.5
 <br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS RPMs 8
+<br>Red Hat Satellite Tools 6.10 for RHEL 8 x86_64
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2768.png?raw=true">
 
 Con los repositorios habilitados, publicamos una nueva version del CV
