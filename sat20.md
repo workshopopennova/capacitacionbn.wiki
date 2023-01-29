@@ -57,16 +57,16 @@ Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilit
 # satellite-installer \
 --foreman-proxy-dhcp true \
 --foreman-proxy-dhcp-managed true \
---foreman-proxy-dhcp-gateway "192.168.20.123" \
+--foreman-proxy-dhcp-gateway "192.168.200.202" \
 --foreman-proxy-dhcp-interface "ens224" \
---foreman-proxy-dhcp-nameservers "192.168.20.123" \
---foreman-proxy-dhcp-range "192.168.20.10 192.168.20.110" \
---foreman-proxy-dhcp-server "192.168.20.123" \
+--foreman-proxy-dhcp-nameservers "192.168.200.202" \
+--foreman-proxy-dhcp-range "192.168.200.10 192.168.200.110" \
+--foreman-proxy-dhcp-server "192.168.200.202" \
 --foreman-proxy-dns true \
 --foreman-proxy-dns-managed true \
---foreman-proxy-dns-forwarders "192.168.10.120" \
---foreman-proxy-dns-reverse "20.168.192.in-addr.arpa" \
---foreman-proxy-dns-server "192.168.20.123" \
+--foreman-proxy-dns-forwarders "192.168.100.200" \
+--foreman-proxy-dns-reverse "200.168.192.in-addr.arpa" \
+--foreman-proxy-dns-server "192.168.200.202" \
 --foreman-proxy-dns-zone "opennovalabs.pe" \
 --foreman-proxy-tftp true \
 --foreman-proxy-tftp-managed true
