@@ -91,7 +91,7 @@ Nota: En el caso de utilizar otro USER colocarle su valor respectivo.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1819.png?raw=true">
 
-En la opción de Suscripciones verificar que **Auto-Attach** este en **si**, y seleccionar una suscripción de **Red Hat Cloud Infraestructure, Self-Support**.
+En la opción de Suscripciones verificar que **Auto-Attach** este en **si**, y seleccionar una suscripción de VMs ilimitadas de **Red Hat Enterprise Linux, Self-Support (128 Sockets, NFR, Partner Only)**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1820.png?raw=true">
 
