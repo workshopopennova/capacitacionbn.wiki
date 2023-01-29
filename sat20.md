@@ -112,7 +112,7 @@ Con el ENV y el CV creado podemos realizar un despliegue customizado de un siste
 
 Para iniciar el despliegue de un sistema RHEL de forma manual, necesitamos un parametro unico que servira para la creacion del perfil e imagen de aprovisionamiento, en este ejemplo usaremos la MAC-ADDRESS de una VM disponible
 
-Para iniciar el despliegue, usaremos la VM deploy100+X, para acceder a esta VM primero debemos agregar en el sistema cliente donde se ejecuta la VPN el nombre <strong>vcenter.opennova.pe</strong> asociado a la ip <strong>192.168.10.122</strong> donde ingresaremos:
+Para iniciar el despliegue, usaremos la VM deploy100+X, para acceder a esta VM primero debemos agregar en el sistema cliente donde se ejecuta la VPN el nombre <strong>vcenter.opennova.pe</strong> asociado a la ip <strong>192.168.100.201</strong> donde ingresaremos:
 
 <br>https://vcenter.opennova.pe/
 <br>Cliente HTML
