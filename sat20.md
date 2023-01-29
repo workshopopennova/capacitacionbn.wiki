@@ -260,7 +260,7 @@ Editamos el sistema RHEL 8.5 y en tablas de particiones agregamos el Kickstart d
 Con estos cambios podemos desplegar el sistema deploy200+X pero haciendo el siguiente cambio para que la tabla de particiones sea customizada
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2792.png?raw=true">
 
-Recuerde asociar el depliegue con la IP 192.168.20.200+X y referenciar la MAC-ADDRESS de su VM. Podria tener los mismo errores del primer despliegue, al finalizar el despliegue valide su sistema usando los siguientes comandos
+Recuerde asociar el depliegue con la IP 192.168.200.110+X y referenciar la MAC-ADDRESS de su VM. Podria tener los mismo errores del primer despliegue, al finalizar el despliegue valide su sistema usando los siguientes comandos
 
 ```
 # cat /etc/redhat-release
