@@ -49,8 +49,8 @@ Primero verificamos el espacio libre en el VG destinado a Satellite
 ```
 # vgs
   VG    #PV #LV #SN Attr   VSize    VFree
-  vg_00   1   9   0 wz--n-   88.00g    4.00m
-  vg_01   1   3   0 wz--n- <256.00g 1020.00m
+  rhel   1   9   0 wz--n-   88.00g    4.00m
+  sat   1   3   0 wz--n- <256.00g 1020.00m
 ```
 
 Usamos el disco SDC libre
@@ -85,16 +85,16 @@ Creamos el PV y lo agregamos al VG
 ```
 # pvcreate /dev/sdc1
   Physical volume "/dev/sdc1" successfully created.
-# vgextend vg_01 /dev/sdc1
-  Volume group "vg_01" successfully extended
+# vgextend sat /dev/sdc1
+  Volume group "sat" successfully extended
 ```
 
-Verificamos el nuevo espacio disponible en el vg_01
+Verificamos el nuevo espacio disponible en el sat
 ```
 # vgs
   VG    #PV #LV #SN Attr   VSize   VFree
-  vg_00   1   9   0 wz--n-  88.00g  4.00m
-  vg_01   2   3   0 wz--n- 275.99g 20.99g
+  rhel   1   9   0 wz--n-  88.00g  4.00m
+  sat   2   3   0 wz--n- 275.99g 20.99g
 ```
 
 Verificamos el espacio disponible en los LVM
@@ -105,18 +105,18 @@ devtmpfs                                      5.8G     0  5.8G   0% /dev
 tmpfs                                         5.8G   28K  5.8G   1% /dev/shm
 tmpfs                                         5.8G  9.1M  5.8G   1% /run
 tmpfs                                         5.8G     0  5.8G   0% /sys/fs/cgroup
-/dev/mapper/vg_00-root                         30G  5.0G   25G  17% /
-/dev/mapper/vg_00-home                        5.0G   33M  5.0G   1% /home
-/dev/mapper/vg_00-opt                          10G  3.5G  6.6G  35% /opt
-/dev/mapper/vg_00-var                          10G  5.1G  5.0G  51% /var
-/dev/mapper/vg_00-tmp                         5.0G   35M  5.0G   1% /tmp
-/dev/mapper/vg_00-var_tmp                     5.0G   33M  5.0G   1% /var/tmp
-/dev/mapper/vg_01-var_lib_qpidd               5.0G   33M  5.0G   1% /var/lib/qpidd
+/dev/mapper/rhel-root                         30G  5.0G   25G  17% /
+/dev/mapper/rhel-home                        5.0G   33M  5.0G   1% /home
+/dev/mapper/rhel-opt                          10G  3.5G  6.6G  35% /opt
+/dev/mapper/rhel-var                          10G  5.1G  5.0G  51% /var
+/dev/mapper/rhel-tmp                         5.0G   35M  5.0G   1% /tmp
+/dev/mapper/rhel-var_tmp                     5.0G   33M  5.0G   1% /var/tmp
+/dev/mapper/sat-var_lib_qpidd               5.0G   33M  5.0G   1% /var/lib/qpidd
 /dev/sda1                                    1014M  160M  855M  16% /boot
-/dev/mapper/vg_01-var_opt_rh_rh_postgresql12   20G  1.4G   19G   7% /var/opt/rh/rh-postgresql12
-/dev/mapper/vg_01-var_lib_pulp                230G  3.9G  227G   2% /var/lib/pulp
-/dev/mapper/vg_00-var_log                      10G   49M   10G   1% /var/log
-/dev/mapper/vg_00-var_log_audit               5.0G   37M  5.0G   1% /var/log/audit
+/dev/mapper/sat-var_opt_rh_rh_postgresql12   20G  1.4G   19G   7% /var/opt/rh/rh-postgresql12
+/dev/mapper/sat-var_lib_pulp                230G  3.9G  227G   2% /var/lib/pulp
+/dev/mapper/rhel-var_log                      10G   49M   10G   1% /var/log
+/dev/mapper/rhel-var_log_audit               5.0G   37M  5.0G   1% /var/log/audit
 tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 
 # lvs
@@ -137,12 +137,12 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 
 Ampliamos en 10G adicional la particion /var/lib/pulp
 ```
-# lvresize -L +10G /dev/vg_01/var_lib_pulp
-  Size of logical volume vg_01/var_lib_pulp changed from 230.00 GiB (58880 extents) to 240.00 GiB (61440 extents).
-  Logical volume vg_01/var_lib_pulp successfully resized.
+# lvresize -L +10G /dev/sat/var_lib_pulp
+  Size of logical volume sat/var_lib_pulp changed from 230.00 GiB (58880 extents) to 240.00 GiB (61440 extents).
+  Logical volume sat/var_lib_pulp successfully resized.
 
-# xfs_growfs /dev/vg_01/var_lib_pulp
-meta-data=/dev/mapper/vg_01-var_lib_pulp isize=512    agcount=4, agsize=15073280 blks
+# xfs_growfs /dev/sat/var_lib_pulp
+meta-data=/dev/mapper/sat-var_lib_pulp isize=512    agcount=4, agsize=15073280 blks
          =                       sectsz=512   attr=2, projid32bit=1
          =                       crc=1        finobt=0 spinodes=0
 data     =                       bsize=4096   blocks=60293120, imaxpct=25
@@ -162,18 +162,18 @@ devtmpfs                                      5.8G     0  5.8G   0% /dev
 tmpfs                                         5.8G   28K  5.8G   1% /dev/shm
 tmpfs                                         5.8G  9.1M  5.8G   1% /run
 tmpfs                                         5.8G     0  5.8G   0% /sys/fs/cgroup
-/dev/mapper/vg_00-root                         30G  5.0G   25G  17% /
-/dev/mapper/vg_00-home                        5.0G   33M  5.0G   1% /home
-/dev/mapper/vg_00-opt                          10G  3.5G  6.6G  35% /opt
-/dev/mapper/vg_00-var                          10G  5.1G  5.0G  51% /var
-/dev/mapper/vg_00-tmp                         5.0G   35M  5.0G   1% /tmp
-/dev/mapper/vg_00-var_tmp                     5.0G   33M  5.0G   1% /var/tmp
-/dev/mapper/vg_01-var_lib_qpidd               5.0G   33M  5.0G   1% /var/lib/qpidd
+/dev/mapper/rhel-root                         30G  5.0G   25G  17% /
+/dev/mapper/rhel-home                        5.0G   33M  5.0G   1% /home
+/dev/mapper/rhel-opt                          10G  3.5G  6.6G  35% /opt
+/dev/mapper/rhel-var                          10G  5.1G  5.0G  51% /var
+/dev/mapper/rhel-tmp                         5.0G   35M  5.0G   1% /tmp
+/dev/mapper/rhel-var_tmp                     5.0G   33M  5.0G   1% /var/tmp
+/dev/mapper/sat-var_lib_qpidd               5.0G   33M  5.0G   1% /var/lib/qpidd
 /dev/sda1                                    1014M  160M  855M  16% /boot
-/dev/mapper/vg_01-var_opt_rh_rh_postgresql12   20G  1.4G   19G   7% /var/opt/rh/rh-postgresql12
-/dev/mapper/vg_01-var_lib_pulp                240G  3.9G  237G   2% /var/lib/pulp
-/dev/mapper/vg_00-var_log                      10G   49M   10G   1% /var/log
-/dev/mapper/vg_00-var_log_audit               5.0G   45M  5.0G   1% /var/log/audit
+/dev/mapper/sat-var_opt_rh_rh_postgresql12   20G  1.4G   19G   7% /var/opt/rh/rh-postgresql12
+/dev/mapper/sat-var_lib_pulp                240G  3.9G  237G   2% /var/lib/pulp
+/dev/mapper/rhel-var_log                      10G   49M   10G   1% /var/log
+/dev/mapper/rhel-var_log_audit               5.0G   45M  5.0G   1% /var/log/audit
 tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 
 # lvs
