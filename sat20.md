@@ -156,7 +156,7 @@ En ese caso enviar el boton de ALT+CONTROL+DELETE
 Si en caso el error persista, retornar en el snapshot VACIO y enviar el boton ALT+CONTROL+DELETE
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2759.png?raw=true">
 
-Una vez finalizado la instalacion, conectese al servidor satelli 192.168.100.201 con el usuario remote y contraseña redhat desde el ejecute el comando SSH para conectarse a su equipo deployX+100 con el usuario root y la contraseña ingresada
+Una vez finalizado la instalacion, conectese al servidor satelli 192.168.100.202 con el usuario remote y contraseña redhat desde el ejecute el comando SSH para conectarse a su equipo deployX+100 con el usuario root y la contraseña ingresada
 
 Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sistema
 
