@@ -205,7 +205,7 @@ Si ingresa a la seccion de CONTENIDO > SUSCRIPCIONES podra ver que las suscripci
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2813.png?raw=true"></p>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2814.png?raw=true"></p>
 
-Debera descargar de la ruta ftp://192.168.10.124/manifiestos/ el nuevo manifiesto NEW_DEFAULT y lo importamos a la plataforma
+Debera descargar de la ruta ftp://192.168.100.203/manifiestos/ el nuevo manifiesto NEW_DEFAULT y lo importamos a la plataforma
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2815.png?raw=true"></p>
 
 Seleccionamos el nuevo manifiesto
@@ -341,7 +341,7 @@ Inicie sesion con el usuario satellite y la clave <strong>RedHat123$</strong>
 
 En caso de tener problemas con la autenticacion, validar que la hora del serverX sea correcta, en caso de no estar sincronizado forzarlo con el comando:
 ```
-# chronyd -q 'server 192.168.10.120 iburst'
+# chronyd -q 'server 192.168.100.200 iburst'
 ```
 
 <h3><br><strong>## Laboratorio de la unidad</strong></h3>
@@ -360,7 +360,7 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 <br>
 <br><strong>Actualizacion de manifiesto</strong>
 <br>Verifique la vigencia del manifiesto de la organizacion default
-<br>Actualice el manifiesto a uno nuevo proporcionado por el instructor en la ruta ftp://192.168.10.124/manifiestos
+<br>Actualice el manifiesto a uno nuevo proporcionado por el instructor en la ruta ftp://192.168.100.203/manifiestos
 <br>
 <br><strong>Integracion con IDM</strong>
 <br>Integre su plataforma satellite con el servidor idm
