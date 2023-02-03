@@ -120,7 +120,7 @@
 - <a href="sat09">Apoyese en esta documentacion</a>
 
 
-8. Actualice sus sist4emas RHEL8 y RHEL7 usando su servidor Satellite
+8. (Opcional)Actualice sus sist4emas RHEL8 y RHEL7 usando su servidor Satellite
 - <a href="sat701">Apoyese en esta documentacion</a>
 - <a href="sat702">Apoyese en esta documentacion</a>
 
