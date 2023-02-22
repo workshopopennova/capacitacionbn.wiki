@@ -215,7 +215,7 @@ Una vez instalado el sistema debería realizar respaldos de la infraestructura, 
 <br>- Instale su propio servidor IDM en su dominio asignado de forma interactiva
 <br>- Desinstale el servicio IDM para recuperar el sistema operativo
 <br>- Reinicie el sistema
-<br>- Instale el servidor IDM de forma automatizada con integración con el servidor DNS del salon(192.168.0.120) y los usuarios tenga el ID desde 70000 hasta 80000
+<br>- Instale el servidor IDM de forma automatizada con integración con el servidor DNS del salon(192.168.100.200) y los usuarios tenga el ID desde 70000 hasta 80000
 
 
 
