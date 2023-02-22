@@ -84,7 +84,7 @@ server 192.168.100.200 iburst
 En caso de realizar la conexión remota por una red inestable o que tiende a desconexiones, podemos proteger la conexión con el aplicativo screen
 
 ```
-# yum install -y screen
+# yum install -y ftp://ftp.opennova.pe/instaladores/screen-4.6.2-12.el8.x86_64.rpm
 ```
 
 Crear conexión
