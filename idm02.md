@@ -186,7 +186,7 @@ De ser necesario, volver a configurar las reglas de firewall
 <br>`# firewall-cmd --permanent --add-service=ntp`
 <br>`# firewall-cmd --reload`
 
-Una vez instalado el sistema debería realizar respaldos de la infraestructura, podría apoyarse en soluciones de respaldo sobre plataforma de virtualización o en los comandos `ipa-backup` e `ipa-restore`
+Una vez instalado el sistema debería realizar respaldos de la infraestructura, podría apoyarse en soluciones de respaldo sobre plataforma de virtualización o en los comandos `ipa-backup` e `ipa-restore` y realizar actualizaciones con el comando `ipa-server-upgrade`
 
 <h3><strong>Laboratorio</strong></h3>
 <br>- Instale su propio servidor IDM en su dominio asignado de forma interactiva
