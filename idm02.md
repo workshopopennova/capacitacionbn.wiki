@@ -48,14 +48,14 @@ En caso de no contar con una suscripción activa, se puede utilizar un repositor
 [BaseOS]
 name=BaseOS
 enabled=1
-baseurl=ftp://192.168.0.120/rhel8/BaseOS
+baseurl=ftp://ftp.opennova.pe/rhel82/BaseOS
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
 [AppStream]
 name=AppStream
 enabled=1
-baseurl=ftp://192.168.0.120/rhel8/AppStream
+baseurl=ftp://ftp.opennova.pe/rhel82/AppStream
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
@@ -90,11 +90,11 @@ Ahora podemos instalar los modulos de dns y el cliente idm
 
 Una vez instalado los paquetes necesarios para el servidor Red Hat IDM procedemos a configurar el servicio, para ello primero debemos validar que el servidor cumpla una resolución de nombres básica con el comando `dig`
 
-`# dig +short idm.domain01.net
+`# dig +short idm.domain08.net
 
 En caso de no contar un registro DNS podemos utilizar el registro local en el archivo `/etc/hosts` para cumplir con el proceso de instalación hasta que el administrador de red cree el registro en el DNS corporativo
 
-`# echo "192.168.0.171 idm.domain01.net" >> /etc/hosts`
+`# echo "192.168.100.18 idm.domain08.net" >> /etc/hosts`
 
 Validamos el nuevo registro
 
@@ -110,9 +110,9 @@ En caso el dominio ya exista en la red o internet, el instalador nos mostrara la
 
 Debemos responder las preguntas de instalar con la siguiente configuración sugerida
 <br>Do you want to configure integrated DNS (BIND)?: <strong>yes</strong>
-<br>Server host name: <strong>idm.domain01.net</strong>
-<br>Please confirm the domain name: <strong>domain01.net</strong>
-<br>Please provide a realm name: <strong>DOMAIN01.NET</strong>
+<br>Server host name: <strong>idm.domain08.net</strong>
+<br>Please confirm the domain name: <strong>domain08.net</strong>
+<br>Please provide a realm name: <strong>DOMAIN08.NET</strong>
 <br>Directory Manager password: <strong>Passw0rd$</strong>
 <br>Password (confirm): <strong>Passw0rd$</strong>
 <br>IPA admin password: <strong>Passw0rd$</strong>
