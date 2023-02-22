@@ -159,7 +159,9 @@ Cambien podemos examinar el estado de los servicios idm con el comando
 
 El proceso de desinstalación permite recuperar el sistema operativo para su uso en otras aplicaciones, para detener los servicios y desinstalarlos del sistema se debe usar el comando:
 
-`# ipa-server-install --uninstall`
+```
+# ipa-server-install --uninstall
+```
 
 Posterior la desinstalación, se recomienda reiniciar el sistema para depurar cualquier información en memoria del sistema anterior.
 
