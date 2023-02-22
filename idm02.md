@@ -81,6 +81,29 @@ server 192.168.100.200 iburst
 # chronyc sources
 ```
 
+En caso de realizar la conexión remota por una red inestable o que tiende a desconexiones, podemos proteger la conexión con el aplicativo screen
+
+```
+# yum install -y screen
+```
+
+```
+Crear conexión
+# screen -S andy
+```
+```
+Listar conexión screen, identificar el id ejemplo: 3081**
+```
+# screen -ls
+There is a screen on:
+        3081.andy      (Attached)
+```
+
+En caso de des-conexión abrir otro terminal y ejecutar el comando indicado para restablecer la conexión, recordar poner el id que se genere en su terminal**
+```
+# screen -r 3081
+```
+
 Al validar la disponibilidad de los repositorios se podrá activar el módulo de IDM con:
 
 `# dnf module enable idm:DL1`
