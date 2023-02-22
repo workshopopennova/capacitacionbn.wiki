@@ -153,7 +153,9 @@ Con la instalación del sistema se debe también aperturar los servicios a trav�
 Ahora podemos examinar la plataforma ingresando a la ruta `https://idm.domain08.net`, de ser necesario agregar `192.168.100.18 idm.domain08.net` al archivo hosts de su estación de trabajo.
 
 Cambien podemos examinar el estado de los servicios idm con el comando
-`# ipactl status`
+```
+# ipactl status
+```
 
 <strong>## Desinstalación del servidor Red Hat IDM</strong>
 
