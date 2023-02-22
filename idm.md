@@ -2,7 +2,7 @@
 </p>
 <h1 align="center">Red Hat Identity Management</h1>
 <p align="center">
-Workshop elaborado para el cliente Global Bank Panamá
+Workshop elaborado para el cliente Banco de la Nacion
 <br><a href="https://www.redhat.com"><strong>Red Hat</strong></a>
   <br>
   <br>
