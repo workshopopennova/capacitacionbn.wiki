@@ -92,6 +92,7 @@ Crear conexión
 # screen -S andy
 ```
 ```
+
 Listar conexión screen, identificar el id ejemplo: 3081**
 ```
 # screen -ls
