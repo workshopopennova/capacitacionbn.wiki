@@ -66,6 +66,15 @@ El comando `dnf repolist` nos permitirá validar la disponibilidad de los reposi
 
 `# dnf repolist`
 
+Como buena practica, el sistema IDM debe contar con una hora sincronizada, para ello habilitar la sincronización con el servidor ntp del salón 192.168.100.200
+
+`# yum install chrony -y `
+`# vi /etc/chrony.conf`
+server 192.168.100.200 iburst
+`# systemctl restart chronyd`
+`# systemctl enable chronyd`
+`# chronyc sources`
+
 Al validar la disponibilidad de los repositorios se podrá activar el módulo de IDM con:
 
 `# dnf module enable idm:DL1`
