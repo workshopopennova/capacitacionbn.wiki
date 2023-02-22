@@ -146,7 +146,7 @@ Con la instalación del sistema se debe también aperturar los servicios a trav�
 <br>`# firewall-cmd --permanent --add-service=ntp`
 <br>`# firewall-cmd --reload`
 
-Ahora podemos examinar la plataforma ingresando a la ruta `https://idm.domain01.net`, de ser necesario agregar `192.168.0.171 idm.domain01.net` al archivo hosts de su estación de trabajo.
+Ahora podemos examinar la plataforma ingresando a la ruta `https://idm.domain08.net`, de ser necesario agregar `192.168.100.18 idm.domain08.net` al archivo hosts de su estación de trabajo.
 
 <strong>## Desinstalación del servidor Red Hat IDM</strong>
 
