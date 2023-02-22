@@ -163,7 +163,7 @@ Posterior la desinstalación, se recomienda reiniciar el sistema para depurar cu
 
 Conociendo el proceso de instalación, podemos simplificarlo con parámetros avanzados desde la misma instalación, por ejemplo instalemos el sistema con la siguiente linea de comandos analizando las mejoras propuestas por el instructor
 
-`# ipa-server-install --realm=DOMAIN01.NET --domain=domain01.net --ds-password=Passw0rd$ --admin-password=Passw0rd$ --hostname=idm.domain01.net --ip-address=192.168.0.171 --setup-dns --forwarder 192.168.0.120 --reverse-zone=0.168.192.in-addr.arpa --idstart=60000 --idmax=10000000 --allow-zone-overlap --no-ntp` 
+`# ipa-server-install --realm=DOMAIN08.NET --domain=domain08.net --ds-password=Passw0rd$ --admin-password=Passw0rd$ --hostname=idm.domain08.net --ip-address=192.168.100.18 --setup-dns --forwarder 192.168.100.200 --reverse-zone=100.168.192.in-addr.arpa --idstart=60000 --idmax=10000000 --allow-zone-overlap --no-ntp` 
 
 De ser necesario, volver a configurar las reglas de firewall
 <br>`# firewall-cmd --permanent --add-service=http`
