@@ -80,6 +80,21 @@ Notamos que al crear el usuario de nuevo, este no recupera su UID original, este
 
 `# ipa user-mod jaime.zamudio --shel=/bin/bash --uid=60002 --gid=6002`
 
+En el servidor IDM podemos loguearnos con el usuario jaime.zamudio
+```
+login as: jaime.zamudio
+Keyboard-interactive authentication prompts from server:
+| Password:
+End of keyboard-interactive prompts from server
+Creating directory '/home/jaime.zamudio'.
+[jaime.zamudio@idm ~]$ pwd
+/home/jaime.zamudio
+[jaime.zamudio@idm ~]$ echo $SHELL
+/bin/bash
+[jaime.zamudio@idm ~]$ id
+uid=60002(jaime.zamudio) gid=6002 groups=6002 context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023
+```
+
 
 
 
