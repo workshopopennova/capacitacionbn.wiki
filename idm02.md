@@ -25,11 +25,13 @@
 
 <strong>Requisitos:</strong>
 <br><strong>- Sistema Operativo RHEL 8.2</strong>
-<br><strong>- Alumno 01:</strong><br>  - idm: 192.168.0.171 client: 192.168.0.181 dominio: domain01.net
-<br><strong>- Alumno 02:</strong><br>  - idm: 192.168.0.172 client: 192.168.0.182 dominio: domain02.net
-<br><strong>- Alumno 03:</strong><br>  - idm: 192.168.0.173 client: 192.168.0.183 dominio: domain03.net
-<br><strong>- Alumno 04:</strong><br>  - idm: 192.168.0.174 client: 192.168.0.184 dominio: domain04.net
-<br><strong>- Alumno 05:</strong><br>  - idm: 192.168.0.175 client: 192.168.0.185 dominio: domain05.net
+<br><strong>- Alumno 01:</strong><br>  - idm: 192.168.100.11 client: 192.168.100.21 dominio: domain01.net
+<br><strong>- Alumno 02:</strong><br>  - idm: 192.168.100.12 client: 192.168.100.22 dominio: domain02.net
+<br><strong>- Alumno 03:</strong><br>  - idm: 192.168.100.13 client: 192.168.100.23 dominio: domain03.net
+<br><strong>- Alumno 04:</strong><br>  - idm: 192.168.100.14 client: 192.168.100.24 dominio: domain04.net
+<br><strong>- Alumno 05:</strong><br>  - idm: 192.168.100.15 client: 192.168.100.25 dominio: domain05.net
+<br><strong>- Alumno 06:</strong><br>  - idm: 192.168.100.16 client: 192.168.100.26 dominio: domain05.net
+<br><strong>- Alumno 07:</strong><br>  - idm: 192.168.100.17 client: 192.168.100.27 dominio: domain05.net
 </p>
 
 <strong>## Instalación del servidor Red Hat IDM</strong>
