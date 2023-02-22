@@ -87,10 +87,9 @@ En caso de realizar la conexión remota por una red inestable o que tiende a des
 # yum install -y screen
 ```
 
-```
 Crear conexión
-# screen -S andy
 ```
+# screen -S andy
 ```
 
 Listar conexión screen, identificar el id ejemplo: 3081**
