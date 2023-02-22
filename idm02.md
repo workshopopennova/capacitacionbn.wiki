@@ -38,9 +38,10 @@
 
 El proceso de instalación inicia con la habilitación de los repositorios de sistema operativo `rhel-8-for-x86_64-baseos-rpms` y `rhel-8-for-x86_64-appstream-rpms` con los comandos:
 
-`# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms`
-
-`# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms`
+```
+# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms
+# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms
+```
 
 
 En caso de no contar con una suscripción activa, se puede utilizar un repositorio creado a partir del ISO de RHEL 8.2 editando el archivo de configuración de repositorio en la ruta `/etc/yum.repos.d/rhel.repo` con el siguiente contenido:
