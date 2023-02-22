@@ -61,6 +61,10 @@ Luego podemos crear un usuario con el domando
 
 `# ipa user-add juan.reyes --first=Juan --last=Reyes`
 
+En caso desee modificar algun parametro de creacion, como el shell, podemos usar
+
+`# ipa user-mod --shel=/bin/bash juan.reyes`
+
 Para setear la contraseña usamos
 
 `# ipa passwd juan.reyes`
