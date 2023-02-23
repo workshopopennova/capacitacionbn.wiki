@@ -102,6 +102,37 @@ A fin de mejorar la seguridad, podemos activar el doble factor de autenticación
 <br>Habilitar con el usuario admin la doble autenticación de cada usuario
 <br>Cada usuario deberá crear su propio token
 
+Con el usuario admin, seleccionamos el usuario andy.reyes
+<IMAGEN>
+
+Activar la casilla de doble factor de autenticación y guardamos los cambios
+<IMAGEN>
+
+Iniciar sesión por GUI  con el usuario andy.reyes con la contraseña tradicional
+<IMAGEN>
+
+En la sección de FICHAS OTP, agregar una nueva
+<IMAGEN>
+
+Creamos una nueva ficha basada en tiempo OTP
+<IMAGEN>
+
+El sistema generara un QR que escanearemos con el app FreeOTP
+<IMAGEN>
+
+En su app vera un código que se regenerara cada cierta cantidad de segundos, usara ese código para complementar su contraseña actual
+<IMAGEN>
+
+Desloguese del sistema y vuelva a ingresar usando ahora la contraseña doble con la forma de <CONTRASEÑA LOCAL><TOKEN>
+<IMAGEN>
+
+
+
+
+
+
+
+
 
 
 
