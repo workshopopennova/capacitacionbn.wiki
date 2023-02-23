@@ -103,7 +103,7 @@ A fin de mejorar la seguridad, podemos activar el doble factor de autenticación
 <br>Cada usuario deberá crear su propio token
 
 Con el usuario admin, seleccionamos el usuario andy.reyes
-<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/upgrade/idm_a001.png?raw=true"></p>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a001.png?raw=true"></p>
 
 Activar la casilla de doble factor de autenticación y guardamos los cambios
 <IMAGEN>
