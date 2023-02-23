@@ -158,7 +158,7 @@ Puede validar su Ficha OTP
 <br><strong>Opcional</strong>
 <br>Al primer usuario creado (usuario personal), habilite el doble factor de autenticación
 
-Tips de Linux: puede utilizar la siguiente estructura de Linux como apoyo
+<strong>Tips de Linux:<strong> puede utilizar la siguiente estructura de Linux como apoyo
 <br>`# echo "Andy.Reyes" >> users.txt`
 <br>`# vi script.sh`
 <br>`for A in $(cat users.txt)`
