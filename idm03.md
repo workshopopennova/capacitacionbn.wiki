@@ -163,7 +163,7 @@ Puede validar su Ficha OTP
 <br>`# vi script.sh`
 <br>`for A in $(cat users.txt)`
 <br>`do`
-<br>`echo $A | awk -F "," '{print $1," ",$2}'`
+<br>`echo $A | awk -F "," '{print $1,".",$2}'`
 <br>`done`
 <br>`# sh script.sh`
 
