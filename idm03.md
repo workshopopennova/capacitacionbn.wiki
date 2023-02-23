@@ -129,48 +129,34 @@ Desloguese del sistema y vuelva a ingresar usando ahora la contraseña doble con
 Puede validar su Ficha OTP
 <p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a009.png?raw=true"></p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <h3>Laboratorio</h3>
 
-<br>Con lo aprendido en esta sección y sus conocimientos de sistemas Linux, intente crear los siguientes usuarios en un procedimiento automatizado
-<br>Juan,Perez
-<br>Pedro,Rodriguez
-<br>Maria,Gomez
-<br>Luis,Fernandez
-<br>Andy,Lopez
-<br>Jorge,Diaz
-<br>Mario,Martinez
-<br>Esteban,Perez
-<br>Jose,Garcia
-<br>Jorge,Sanchez
-<br>Jaime,Romero
-<br>Edgar,Sosa
-<br>Julio,Torres
-<br>Victor,Alvarez
-<br>Paul,Ruiz
-<br>Renzo,Ramirez
-<br>Carlos,Flores
-<br>Pedro,Benitez
-<br>Rosa,Acosta
+<br>Con lo aprendido en esta sección y sus conocimientos de sistemas Linux, cree los siguientes usuarios
+
+<br>`<su nombre>.<su apellido>`
+<br>Juan.Perez
+<br>Pedro.Rodriguez
+<br>Maria.Gomez
+<br>Luis.Fernandez
+<br>Andy.Lopez
+<br>Jorge.Diaz
+<br>Mario.Martinez
+<br>Esteban.Perez
+<br>Jose.Garcia
+<br>Jorge.Sanchez
+<br>Jaime.Romero
+<br>Edgar.Sosa
+<br>Julio.Torres
+<br>Victor.Alvarez
+<br>Paul.Ruiz
+<br>Renzo.Ramirez
+<br>Carlos.Flores
+<br>Pedro.Benitez
+<br>Rosa.Acosta
 <br>
 
 Tips de Linux: puede utilizar la siguiente estructura de Linux como apoyo
-<br>`# echo "Andy,Reyes" >> users.txt`
+<br>`# echo "Andy.Reyes" >> users.txt`
 <br>`# vi script.sh`
 <br>`for A in $(cat users.txt)`
 <br>`do`
