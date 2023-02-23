@@ -103,7 +103,7 @@ A fin de mejorar la seguridad, podemos activar el doble factor de autenticación
 <br>Cada usuario deberá crear su propio token
 
 Con el usuario admin, seleccionamos el usuario andy.reyes
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/upgrade/idm_a001.png?raw=true"></p>
 
 Activar la casilla de doble factor de autenticación y guardamos los cambios
 <IMAGEN>
@@ -124,6 +124,9 @@ En su app vera un código que se regenerara cada cierta cantidad de segundos, us
 <IMAGEN>
 
 Desloguese del sistema y vuelva a ingresar usando ahora la contraseña doble con la forma de <CONTRASEÑA LOCAL><TOKEN>
+<IMAGEN>
+
+Puede validar su Ficha OTP
 <IMAGEN>
 
 
