@@ -95,6 +95,14 @@ Creating directory '/home/jaime.zamudio'.
 uid=60002(jaime.zamudio) gid=6002 groups=6002 context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023
 ```
 
+A fin de mejorar la seguridad, podemos activar el doble factor de autenticación con un token que complemente la contraseña local para formar una nueva contraseña de la forma <LOCAL><TOKEN>
+
+Requisitos: 
+En su celular instalar un aplicativo que generen tokens escaneando un QR (ekemplo FreeOTP)
+Habilitar con el usuario admin la doble autenticación de cada usuario
+Cada usuario deberá crear su propio token
+
+
 
 
 
