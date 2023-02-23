@@ -168,9 +168,8 @@ Para remover uno o mas usuarios al grupo usamos
 
 <h3>Laboratorio 01: Usuarios</h3>
 
+<br>Cree un usuario con la forma `<su nombre>.<su apellido>` y cambie su contraseña inicial por una contraseña permanente
 <br>Con lo aprendido en esta sección y sus conocimientos de sistemas Linux, cree los siguientes usuarios
-
-<br>`<su nombre>.<su apellido>`
 <br>Juan.Perez
 <br>Pedro.Rodriguez
 <br>Maria.Gomez
