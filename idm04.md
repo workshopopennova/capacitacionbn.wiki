@@ -65,13 +65,13 @@ Para validar la resolución del registro DNS ingresamos al servidor con el DNS s
 
 Este procedimiento puede realizarse tambien con la linea de comandos:
 <br>`# kinit admin@DOMAIN01.NET`
-<br>`# ipa dnsrecord-add domain01.net client --a-rec 192.168.0.181`
-<br>`# ipa dnsrecord-add 0.168.192.in-addr.arpa. 181 --ptr-rec client.domain01.net.`
-<br>`# dig +short client.domain01.net`
-<br>`# nslookup client.domain01.net`
+<br>`# ipa dnsrecord-add domain01.net ftp --a-rec 192.168.100.203`
+<br>`# ipa dnsrecord-add 100.168.192.in-addr.arpa. 203 --ptr-rec ftp.domain01.net.`
+<br>`# dig +short ftp.domain01.net`
+<br>`# nslookup ftp.domain01.net`
 
 <h3><strong>Laboratorio</strong></h3>
-<br>Con lo aprendido cree un registro DNS mail que redireccione a la IP 192.168.0.120
+<br>Con lo aprendido cree un registro DNS mail que redireccione a la IP 192.168.100.203
 
 <h3><br><strong>## Configurar registros especiales</strong></h3>
 
