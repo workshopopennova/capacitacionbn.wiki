@@ -97,9 +97,8 @@ uid=60002(jaime.zamudio) gid=6002 groups=6002 context=unconfined_u:unconfined_r:
 
 A fin de mejorar la seguridad, podemos activar el doble factor de autenticación con un token que complemente la contraseña local para formar una nueva contraseña de la forma <LOCAL><TOKEN>
 
-<strong>Requisitos:</strong>
-
-<br>En su celular instalar un aplicativo que generen tokens escaneando un QR (ekemplo FreeOTP)
+<br><strong>Requisitos:</strong>
+<br>En su celular instalar un aplicativo que generen tokens escaneando un QR (ejemplo FreeOTP)
 <br>Habilitar con el usuario admin la doble autenticación de cada usuario
 <br>Cada usuario deberá crear su propio token
 
