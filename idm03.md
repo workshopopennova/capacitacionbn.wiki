@@ -106,28 +106,28 @@ Con el usuario admin, seleccionamos el usuario andy.reyes
 <p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a001.png?raw=true"></p>
 
 Activar la casilla de doble factor de autenticación y guardamos los cambios
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a002.png?raw=true"></p>
 
 Iniciar sesión por GUI  con el usuario andy.reyes con la contraseña tradicional
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a003.png?raw=true"></p>
 
 En la sección de FICHAS OTP, agregar una nueva
-<IMAGEN>
+<<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a004.png?raw=true"></p>>
 
 Creamos una nueva ficha basada en tiempo OTP
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a005.png?raw=true"></p>
 
 El sistema generara un QR que escanearemos con el app FreeOTP
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a006.png?raw=true"></p>
 
 En su app vera un código que se regenerara cada cierta cantidad de segundos, usara ese código para complementar su contraseña actual
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a007.png?raw=true"></p>
 
 Desloguese del sistema y vuelva a ingresar usando ahora la contraseña doble con la forma de <CONTRASEÑA LOCAL><TOKEN>
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a008.png?raw=true"></p>
 
 Puede validar su Ficha OTP
-<IMAGEN>
+<p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm_upgrade/idm_a009.png?raw=true"></p>
 
 
 
