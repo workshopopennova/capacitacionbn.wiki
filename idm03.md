@@ -165,6 +165,7 @@ Para remover uno o mas usuarios al grupo usamos
 `# ipa group-remove-member redes --users=luis.fernandez --users=pedro.benitez`
 
 
+
 <h3>Laboratorio 01: Usuarios</h3>
 
 <br>Con lo aprendido en esta sección y sus conocimientos de sistemas Linux, cree los siguientes usuarios
