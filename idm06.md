@@ -178,48 +178,49 @@ Para validar los integrantes de un grupo de equipos podemos usar la linea de com
 <strong>Ejercicio Propuesto</strong>
 
 A continuación se presenta una estructura de grupos de comandos SUDO
-REDES
-/sbin/route
-/sbin/ifconfig
-/bin/ping
-/sbin/dhclient
-/usr/bin/net
-/sbin/iptables
-/usr/bin/rfcomm
-/usr/bin/wvdial
-/sbin/iwconfig
-/sbin/mii-tool
 
-SERVICIOS
-/sbin/service
-/sbin/chkconfig
-/usr/bin/systemctl start
-/usr/bin/systemctl stop
-/usr/bin/systemctl reload
-/usr/bin/systemctl restart
-/usr/bin/systemctl status
-/usr/bin/systemctl enable
-/usr/bin/systemctl disable
+<br>REDES
+<br>/sbin/route
+<br>/sbin/ifconfig
+<br>/bin/ping
+<br>/sbin/dhclient
+<br>/usr/bin/net
+<br>/sbin/iptables
+<br>/usr/bin/rfcomm
+<br>/usr/bin/wvdial
+<br>/sbin/iwconfig
+<br>/sbin/mii-tool
 
-ALMACENAMIENTO
-/sbin/fdisk
-/sbin/sfdisk
-/sbin/parted
-/sbin/partprobe
-/bin/mount
-/bin/umount
+<br>SERVICIOS
+<br>/sbin/service
+<br>/sbin/chkconfig
+<br>/usr/bin/systemctl start
+<br>/usr/bin/systemctl stop
+<br>/usr/bin/systemctl reload
+<br>/usr/bin/systemctl restart
+<br>/usr/bin/systemctl status
+<br>/usr/bin/systemctl enable
+<br>/usr/bin/systemctl disable
 
-PROCESOS
-/bin/nice
-/bin/kill
-/usr/bin/kill
-/usr/bin/killall
+<br>ALMACENAMIENTO
+<br>/sbin/fdisk
+<br>/sbin/sfdisk
+<br>/sbin/parted
+<br>/sbin/partprobe
+<br>/bin/mount
+<br>/bin/umount
 
-SOFTWARE
-/bin/rpm
-/usr/bin/up2date
-/usr/bin/yum
-/usr/bin/dnf
+<br>PROCESOS
+<br>/bin/nice
+<br>/bin/kill
+<br>/usr/bin/kill
+<br>/usr/bin/killall
+
+<br>SOFTWARE
+<br>/bin/rpm
+<br>/usr/bin/up2date
+<br>/usr/bin/yum
+<br>/usr/bin/dnf
 
 
 Defina los siguientes la siguiente estructura de permisos en su servidor IDM
