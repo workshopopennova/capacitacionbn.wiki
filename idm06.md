@@ -85,6 +85,19 @@ A diferencia del servidor IDM el cliente debe integrarse por DNS completamente, 
 <br>`DNS1=<IP del IDM Server>`
 
 Ahora ya podemos configurar el cliente IDM
+```
+# ipa-client-install --ntp-server=192.168.100.200 --mkhomedir
+Discovery was successful!
+Client hostname: client.domain08.net
+Realm: DOMAIN08.NET
+DNS Domain: domain08.net
+IPA Server: idm.domain01.net
+BaseDN: dc=domain01,dc=net
+NTP server: 192.168.100.200
+Continue to configure the system with these values? [no]: yes
+```
+En caso de solicitar credenciales, ingresar el usuario admin del idm con su contraseña
+
 <br>`# ipa-client-install`
 <br>`Do you want to configure chrony with NTP server or pool address?: no`
 <br>`Continue to configure the system with these values?: yes`
