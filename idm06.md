@@ -177,47 +177,58 @@ Para validar los integrantes de un grupo de equipos podemos usar la linea de com
 
 <strong>Ejercicio Propuesto</strong>
 
-A continuación se presenta 3 servicios críticos de la empresa
-<br> - Sistema de facturación
-<br> - Web institucional
-<br> - Tramite documentario
+A continuación se presenta una estructura de grupos de comandos SUDO
+REDES
+/sbin/route
+/sbin/ifconfig
+/bin/ping
+/sbin/dhclient
+/usr/bin/net
+/sbin/iptables
+/usr/bin/rfcomm
+/usr/bin/wvdial
+/sbin/iwconfig
+/sbin/mii-tool
 
-Estos 3 servicios están conformados por los siguientes servidores
-<br><strong>Sistema de facturación</strong>
-<br>webfact
-<br>appfact
-<br>dbfact
-<br><strong>Web institucional</strong>
-<br>balancer
-<br>web01
-<br>web02
-<br>web03
-<br><strong>Tramite documentario</strong>
-<br>webstd
-<br>appstd
-<br>dbstd
+SERVICIOS
+/sbin/service
+/sbin/chkconfig
+/usr/bin/systemctl start
+/usr/bin/systemctl stop
+/usr/bin/systemctl reload
+/usr/bin/systemctl restart
+/usr/bin/systemctl status
+/usr/bin/systemctl enable
+/usr/bin/systemctl disable
 
-Todos los sistemas existen en 3 ambientes
-<br>producción
-<br>desarrollo
-<br>qa
+ALMACENAMIENTO
+/sbin/fdisk
+/sbin/sfdisk
+/sbin/parted
+/sbin/partprobe
+/bin/mount
+/bin/umount
 
-Se requiere una estructura de grupos que divida primero a los servidores por ambiente, luego por sistema para que finalmente el grupo desarrollo administre todos los servidores de desarrollo, de la misma manera qa deberá administrar los servidores de qa y finalmente producción tiene un grupo definido por cada servicio, es decir facturación tiene acceso al grupo de servidores de facturación, web tendrá acceso solo al grupo del web institucional y std a los servidores del sistema de tramite documentarlo.
+PROCESOS
+/bin/nice
+/bin/kill
+/usr/bin/kill
+/usr/bin/killall
 
-Una vez termine con la estructura de grupos, defina 3 grupos de comandos
-<br><strong>redes</strong>
-<br>/usr/sbin/ifcfg
-<br>/usr/sbin/ifdown
-<br>/usr/sbin/ifstat
-<br>/usr/sbin/ifup
-<br><strong>almacenamiento</strong>
-<br>/usr/sbin/cfdisk
-<br>/usr/sbin/fdisk
-<br>/usr/sbin/sfdisk
-<br><strong>restart</strong>
-<br>/usr/sbin/init
+SOFTWARE
+/bin/rpm
+/usr/bin/up2date
+/usr/bin/yum
+/usr/bin/dnf
 
-Defina 3 grupos de usuarios para la gestión de esos permisos en los 3 ambientes, ademas cree un 4to grupo que tenga los 3 grupos de comandos en toda la infraestructura de servidores
+
+Defina los siguientes la siguiente estructura de permisos en su servidor IDM
+Politica-Quien-Que-Donde
+AccesoRedes-Soporte-Redes-TODOS
+AccesoServicios-soporte-Servicios-TOOS
+AccesoAlmacenamiento-soporte-Almacenamiento-LinuxServers
+AccesoProcesos-soporte-Procesos-OracleServers
+AccesoSoftware-soporte-Software-OracleServers
 
 
 <p><br><a href="idm">volver</a></p>
