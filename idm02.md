@@ -52,14 +52,14 @@ En caso de no contar con una suscripción activa, se puede utilizar un repositor
 [BaseOS]
 name=BaseOS
 enabled=1
-baseurl=ftp://ftp.opennova.pe/rhel82/BaseOS
+baseurl=ftp://192.168.100.203/rhel82/BaseOS
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
 [AppStream]
 name=AppStream
 enabled=1
-baseurl=ftp://ftp.opennova.pe/rhel82/AppStream
+baseurl=ftp://192.168.100.203/rhel82/AppStream
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
