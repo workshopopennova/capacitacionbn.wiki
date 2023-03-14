@@ -137,7 +137,7 @@ Podemos ejecutar el mismo procedimiento con la linea de comandos
 
 
 <h3><strong>Laboratorio</strong></h3>
-<br>Usando lo aprendido cree un dominio minombre.net del rango de IPs 192.168.100.0/24, recuerde crear la zona de resolución directa y reversa
+<br>Usando lo aprendido cree un dominio minombre.net del rango de IPs 192.168.200.0/24, recuerde crear la zona de resolución directa y reversa
 
 <h3><br><strong>Laboratorio 01</strong></h3>
 Cree un forwarder de DNS al servidor 4.2.2.1
