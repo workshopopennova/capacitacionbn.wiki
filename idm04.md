@@ -136,9 +136,6 @@ Podemos ejecutar el mismo procedimiento con la linea de comandos
 <br>`# dig +short client.opennovalabs.net`
 
 
-<h3><strong>Laboratorio</strong></h3>
-<br>Usando lo aprendido cree un dominio minombre.net del rango de IPs 192.168.200.0/24, recuerde crear la zona de resolución directa y reversa
-
 <h3><br><strong>Laboratorio 01</strong></h3>
 Cree un forwarder de DNS al servidor 4.2.2.1
 
@@ -147,5 +144,8 @@ Cree un forwarder de DNS al servidor 4.2.2.1
 
 <h3><strong>Laboratorio 03</strong></h3>
 <br>Cree su propio registro MX que apunte al registro mail y valide su funcionamiento
+
+<h3><strong>Laboratorio 04</strong></h3>
+<br>Usando lo aprendido cree un dominio minombre.net del rango de IPs 192.168.200.0/24, recuerde crear la zona de resolución directa y reversa ademas de registros del tipo A y PTR. Cree un registro A llamado mail el cual sera el mail exchanger de su dominio, valide el funcionamiento a nivel de DNS.
 
 <p><br><a href="idm">volver</a></p>
