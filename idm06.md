@@ -230,8 +230,8 @@ Defina los siguientes la siguiente estructura de permisos en su servidor IDM
 <br>AccesoRedes-soporte-Redes-TODOS
 <br>AccesoServicios-soporte-Servicios-TODOS
 <br>AccesoAlmacenamiento-soporte-Almacenamiento-LinuxServers
-<br>AccesoProcesos-soporte-Procesos-OracleServers
-<br>AccesoSoftware-soporte-Software-OracleServers
+<br>AccesoProcesos-soporte-Procesos-LinuxServers
+<br>AccesoSoftware-soporte-Software-LinuxServers
 
 
 <p><br><a href="idm">volver</a></p>
