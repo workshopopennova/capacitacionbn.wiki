@@ -68,7 +68,7 @@ Se puede bloquear el usuario con el comando
 # usermod -L student
 ```
 
-Cambien desbloquear con el comando
+Tambien desbloquear con el comando
 
 ```
 # usermod -U student
