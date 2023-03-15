@@ -39,6 +39,7 @@ Maximum number of days between password change          : 99999
 Number of days of warning before password expires       : 7
 ```
 
+
 Podemos modificar estos parámetros, apoyándonos con el comando
 ```
 # chage --help
@@ -57,7 +58,6 @@ Options:
                                 change to MAX_DAYS
   -R, --root CHROOT_DIR         directory to chroot into
   -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS
-
 ```
 
 A fin de asegurar la autenticación de los usuarios, se requieren definir políticas de asignación de contraseñas a la plataforma actualmente implementada, en caso la organización requiera una política diferente al default debe crearse una nueva politica
