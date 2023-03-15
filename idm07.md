@@ -157,10 +157,10 @@ Ahora intentemos volver a iniciar un terminal al cliente IDM
 <br>-
 
 <h3><strong>Laboratorio</strong></h3>
-<br>Con lo aprendido en el workshop registre el equipo NODE 192.168.100.(30+X) en su plataforma IDM e instale el servicio vsftpd, recuerde que las reglas HBAC default deben estar desactivadas para efectos del laboratorio
+<br>Con lo aprendido en el workshop registre el equipo NODE 192.168.100.(30+X) en su plataforma IDM e instale el servicio vsftpd, recuerde que las reglas HBAC default deben estar desactivadas para efectos del laboratorio.
+<br>El servicio vsftpd debera funcionar con los usuarios del IDM(haga las pruebas con su usuario personal) y solo debera permitir los servicios basicos necesarios para el vsftpd
 
-<br>Instale el servicio VSFTPD
-<br>En el cliente
+<br>Instale el servicio VSFTPD en el server NODE
 <br>
 <br># yum install -y vsftpd
 <br># systemctl start vsftpd
