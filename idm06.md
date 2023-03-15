@@ -222,11 +222,13 @@ A continuación se presenta una estructura de grupos de comandos SUDO
 <br>/usr/bin/yum
 <br>/usr/bin/dnf
 
+<br>Donde se creara el grupo soporte que incluya a su usuario personal
+<br>Ademas crear 2 grupos de equipos, Todos con los servidores IDM y Client y el grupo LinuxServers que solo incluya a client
 
 Defina los siguientes la siguiente estructura de permisos en su servidor IDM
 <br>Politica-Quien-Que-Donde
-<br>AccesoRedes-Soporte-Redes-TODOS
-<br>AccesoServicios-soporte-Servicios-TOOS
+<br>AccesoRedes-soporte-Redes-TODOS
+<br>AccesoServicios-soporte-Servicios-TODOS
 <br>AccesoAlmacenamiento-soporte-Almacenamiento-LinuxServers
 <br>AccesoProcesos-soporte-Procesos-OracleServers
 <br>AccesoSoftware-soporte-Software-OracleServers
