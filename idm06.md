@@ -224,12 +224,12 @@ A continuación se presenta una estructura de grupos de comandos SUDO
 
 
 Defina los siguientes la siguiente estructura de permisos en su servidor IDM
-Politica-Quien-Que-Donde
-AccesoRedes-Soporte-Redes-TODOS
-AccesoServicios-soporte-Servicios-TOOS
-AccesoAlmacenamiento-soporte-Almacenamiento-LinuxServers
-AccesoProcesos-soporte-Procesos-OracleServers
-AccesoSoftware-soporte-Software-OracleServers
+<br>Politica-Quien-Que-Donde
+<br>AccesoRedes-Soporte-Redes-TODOS
+<br>AccesoServicios-soporte-Servicios-TOOS
+<br>AccesoAlmacenamiento-soporte-Almacenamiento-LinuxServers
+<br>AccesoProcesos-soporte-Procesos-OracleServers
+<br>AccesoSoftware-soporte-Software-OracleServers
 
 
 <p><br><a href="idm">volver</a></p>
