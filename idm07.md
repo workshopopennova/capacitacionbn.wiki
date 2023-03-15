@@ -167,13 +167,20 @@ Ahora intentemos volver a iniciar un terminal al cliente IDM
 <br># systemctl enable vsftpd
 <br># firewall-cmd --permanent --add-service=ftp
 <br># firewall-cmd --reload
-<br>Obtengo el ID de mi isuario
-<br># id andy.reyes
-<br># mkdir /home/andy.reyes
-<br>Cambie el permiso de usuario y grupo con el ID identificado
-<br># chown 70011.70011 /home/andy.reyes
+<br># su - andy.reyes
+<br># touch file01
+<br># touch file02
+<br># touch file03
 <br>
-<br>En el server
+
+<br>Crear la regla de HBAC con la siguiente estructura
+<br>Quien=usuario de prueba
+<br>Donde=node.domain01.net
+<br>Servicios=vsftpd
+
+
+
+<br>En otro equipo
 <br>
 <br># yum install -y ftp
 <br># ftp 192.168.0.187
