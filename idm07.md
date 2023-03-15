@@ -26,6 +26,7 @@
 
 <h3><strong>## Establecer políticas de contraseñas</strong></h3>
 Una forma de implementar una política de contraseñas es a través de los comandos del sistema operativo, sin embargo, estas políticas solo se aplicarían a los usuarios locales
+
 ```
 # useradd student
 # passwd student
@@ -41,6 +42,7 @@ Number of days of warning before password expires       : 7
 
 
 Podemos modificar estos parámetros, apoyándonos con el comando
+
 ```
 # chage --help
 Usage: chage [options] LOGIN
