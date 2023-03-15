@@ -136,7 +136,7 @@ La regla ya fue creada, sin embargo tambien existe la necesidad de aumentar los 
 <br>Ejecute los siguientes comandos para obtener un reporte de comandos, usando el reporte cree una regla sudo que permita la ejecución de todo el grupo de comandos
 
 ```
-# yum install -y mlocate
+# yum install -y mlocate zip
 # updatedb
 # locate /usr/bin/ | grep zip
 ```
