@@ -157,9 +157,9 @@ Ahora intentemos volver a iniciar un terminal al cliente IDM
 <br>-
 
 <h3><strong>Laboratorio</strong></h3>
-<br>Con lo aprendido en el primer workshop instale un servicio Linux que implique autenticación, desactive la regla anterior de acceso al idm client y cree una política que acepte el servicio ftp/vsftpd
+<br>Con lo aprendido en el workshop registre el equipo NODE 192.168.100.(30+X) en su plataforma IDM e instale el servicio vsftpd, recuerde que las reglas HBAC default deben estar desactivadas para efectos del laboratorio
 
-<br>Apoyo
+<br>Instale el servicio VSFTPD
 <br>En el cliente
 <br>
 <br># yum install -y vsftpd
