@@ -133,7 +133,7 @@ La regla ya fue creada, sin embargo tambien existe la necesidad de aumentar los 
 
 <h3><br><strong>Laboratorio</strong></h3>
 <br>Use el comando visudo y elimine las 2 lineas que creo en el primer laboratorio y replique la regla de acceso creada por el instructor
-<br>instale el RPM zip y ejecute el comando `# ls -1 /usr/bin/ | grep zip `, cree un grupo del IDM que pueda ejecutar todos esos comandos
+<br>instale el RPM zip y ejecute el comando "ls -1 /usr/bin/ | grep zip", cree un grupo del IDM que pueda ejecutar todos esos comandos
 ```
 # yum install -y zip
 # ls -1 /usr/bin/ | grep zip
