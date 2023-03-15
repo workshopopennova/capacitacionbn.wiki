@@ -62,6 +62,21 @@ Options:
   -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS
 ```
 
+Se puede bloquear el usuario con el comando
+
+```
+# usermod -L student
+```
+
+Cambien desbloquear con el comando
+
+```
+# usermod -U student
+```
+
+
+
+
 A fin de asegurar la autenticación de los usuarios, se requieren definir políticas de asignación de contraseñas a la plataforma actualmente implementada, en caso la organización requiera una política diferente al default debe crearse una nueva politica
 
 <br>Vida máxima (días): 90
