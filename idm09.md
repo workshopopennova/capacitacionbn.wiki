@@ -67,8 +67,88 @@ Restarting SSSD
 Restarting oddjobd
 Restoring umask to 18
 The ipa-restore command was successful
+```
+
+<h3><strong>## Actualización de la plataforma</strong></h3>
+
+Para actualizar la plataforma de IDM podemos apoyarnos en la suscripcion o en un repositorio con un nivel de actualizacion superior al que se tiene implementado, por ejemplo nuestro repositorio apunta al ISO de RHEL 8.2
 
 ```
+# cat /etc/yum.repos.d/rhel.repo
+[BaseOS]
+name=BaseOS
+enabled=1
+baseurl=ftp://192.168.100.203/rhel82/BaseOS
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
+[AppStream]
+name=AppStream
+enabled=1
+baseurl=ftp://192.168.100.203/rhel82/AppStream
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+```
+
+Antes de realizar cualquier mantenimiento se sugiere realizar respaldos de la plataforma a nivel de VM o una solucion de backup externa. Modificamos para que ahora apunte al RHEL 8.3
+```
+# vi /etc/yum.repos.d/rhel.repo
+[BaseOS]
+name=BaseOS
+enabled=1
+baseurl=ftp://192.168.100.203/rhel83/BaseOS
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
+[AppStream]
+name=AppStream
+enabled=1
+baseurl=ftp://192.168.100.203/rhel83/AppStream
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+```
+
+Documentamos la version actual de IDM
+```
+# rpm -qa | grep ipa-server
+ipa-server-dns-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
+ipa-server-common-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
+ipa-server-4.8.4-7.module+el8.2.0+6046+aaa49f96.x86_64
+```
+
+Realizamos la actualización de rpms
+
+```
+# yum update -y
+```
+
+Luego ejecutamos el comando ipa-upgrade
+
+```
+# ipa-upgrade
+```
+
+Finalmente en caso sea necesario, reiniciar el servidor(Actualizaciones de Kernel)
+```
+# reboot
+```
+
+Volver a validar el versionamiento del IDM y el status de los servicios
+
+```
+# rpm -qa | grep ipa-server
+ipa-server-dns-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
+ipa-server-common-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
+ipa-server-4.8.4-7.module+el8.2.0+6046+aaa49f96.x86_64
+$ ipactl status
+```
+
+
+
+
+
+
+
 
 
 
