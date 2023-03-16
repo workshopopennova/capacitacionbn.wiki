@@ -209,7 +209,17 @@ Volver a validar el versionamiento del IDM y el status de los servicios
 ipa-server-common-4.8.7-12.module+el8.3.0+8222+c1bff54a.noarch
 ipa-server-4.8.7-12.module+el8.3.0+8222+c1bff54a.x86_64
 ipa-server-dns-4.8.7-12.module+el8.3.0+8222+c1bff54a.noarch
-$ ipactl status
+# ipactl status
+Directory Service: RUNNING
+krb5kdc Service: RUNNING
+kadmin Service: RUNNING
+named Service: RUNNING
+httpd Service: RUNNING
+ipa-custodia Service: RUNNING
+pki-tomcatd Service: RUNNING
+ipa-otpd Service: RUNNING
+ipa-dnskeysyncd Service: RUNNING
+ipa: INFO: The ipactl command was successful
 ```
 
 <p><br><a href="idm">volver</a></p>
