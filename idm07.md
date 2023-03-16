@@ -203,5 +203,6 @@ ftp> ls
 -rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file02
 -rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file03
 226 Directory send OK.
+ftp> exit
 ```
 
