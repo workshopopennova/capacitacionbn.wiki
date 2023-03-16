@@ -179,9 +179,29 @@ Ahora intentemos volver a iniciar un terminal al cliente IDM
 <br>Servicios=vsftpd
 
 
-
-<br>En otro equipo
+<br>Pruebas desde otro equipo
 <br>
 <br># yum install -y ftp
-<br># ftp 192.168.0.187
-<br>Validamos el acceso
+<br># ftp 192.168.100.(30+X)
+<br>Ingresamos las credenciales del usuario de prueba
+<br>Ejecutamos dir o ls
+
+```
+[root@client ~]# ftp 192.168.100.38
+Connected to 192.168.100.38 (192.168.100.38).
+220 (vsFTPd 3.0.3)
+Name (192.168.100.38:root): andy.reyes
+331 Please specify the password.
+Password:
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls
+227 Entering Passive Mode (192,168,100,38,68,88).
+150 Here comes the directory listing.
+-rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file01
+-rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file02
+-rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file03
+226 Directory send OK.
+```
+
