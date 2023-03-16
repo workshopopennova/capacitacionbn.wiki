@@ -23,3 +23,4 @@ Manual de procedimientos del workshop de la solución Red Hat Identity Managemen
 <br><a href="idm07">- Lineamientos de aseguramiento</a>
 <br><a href="idm08">- Gestión de auditoria</a>
 <br><a href="idm09">- Tareas de mantenimiento sobre la infraestructura de Red Hat IDM</a>
+<br><a href="idm10">- Ejercicio de final de taller</a>
