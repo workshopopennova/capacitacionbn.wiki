@@ -16,4 +16,15 @@
 <br>Cree el grupo soporte y agregue 2 de sus usuarios en ese grupo
 <br><a href="idm03">- Apóyese en la siguiente documentación</a>
 
+
+<br><strong>Modifique el servicio DNS de la siguiente forma:</strong>
+<br>Incluir un segundo forwarder a 4.2.2.1
+<br>Crear una zona directa e inversa opennovalabs.pe 172.16.0.0/24 con al menos el registro client 181
+<br>Cree el registro MX que rediriga las peticiones de correo al registro mail(192.168.100.20+X) el cual también deberá crear en la zona default(domainX.net)
+<br><a href="idm04">- Apóyese en la siguiente documentación</a>
+
+
+
+
+
 <p><br><a href="idm">volver</a></p>
