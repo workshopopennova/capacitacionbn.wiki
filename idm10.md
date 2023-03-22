@@ -28,59 +28,61 @@
 
 Grupos de comandos SUDO
 
-REDES
-/sbin/route
-/sbin/ifconfig
-/bin/ping
-/sbin/dhclient
-/usr/bin/net
-/sbin/iptables
-/usr/bin/rfcomm
-/usr/bin/wvdial
-/sbin/iwconfig
-/sbin/mii-tool
+<br>REDES
+<br>/sbin/route
+<br>/sbin/ifconfig
+<br>/bin/ping
+<br>/sbin/dhclient
+<br>/usr/bin/net
+<br>/sbin/iptables
+<br>/usr/bin/rfcomm
+<br>/usr/bin/wvdial
+<br>/sbin/iwconfig
+<br>/sbin/mii-tool
 
 
-ALMACENAMIENTO
-/sbin/fdisk
-/sbin/sfdisk
-/sbin/parted
-/sbin/partprobe
-/bin/mount
-/bin/umount
+<br>ALMACENAMIENTO
+<br>/sbin/fdisk
+<br>/sbin/sfdisk
+<br>/sbin/parted
+<br>/sbin/partprobe
+<br>/bin/mount
+<br>/bin/umount
 
-APLICACIONES
-/usr/bin/funzip
-/usr/bin/gpg-zip
-/usr/bin/gunzip
-/usr/bin/gzip
-/usr/bin/unzip
-/usr/bin/unzipsfx
-/usr/bin/zip
-/usr/bin/zipcloak
-/usr/bin/zipdetails
-/usr/bin/zipgrep
-/usr/bin/zipinfo
-/usr/bin/zipnote
-/usr/bin/zipsplit
+
+<br>APLICACIONES
+<br>/usr/bin/funzip
+<br>/usr/bin/gpg-zip
+<br>/usr/bin/gunzip
+<br>/usr/bin/gzip
+<br>/usr/bin/unzip
+<br>/usr/bin/unzipsfx
+<br>/usr/bin/zip
+<br>/usr/bin/zipcloak
+<br>/usr/bin/zipdetails
+<br>/usr/bin/zipgrep
+<br>/usr/bin/zipinfo
+<br>/usr/bin/zipnote
+<br>/usr/bin/zipsplit
 
 GRUPOS DE EQUIPOS
 
-TODOS
-idm
-client
-node
+<br>TODOS
+<br>idm
+<br>client
+<br>node
 
-LINUX SERVERS
-client
-node
+
+<br>LINUX SERVERS
+<br>client
+<br>node
 
 Tomando como referencia los grupos del ejercicio anterior, cree la siguiente estructura de reglas SUDO
-Politica-Quien-Que-Donde
-AccesoRedes-Redes-Redes-LinuxServers
-AccesoAlmacenamiento-Almacenamiento-Almacenamiento-LinuxServers
-AccesoAplicaciones-Aplicaciones-Aplicaciones-LinuxServers
-AccesoSoporte-Soporte-(Todos los grupos de comandos)-Todos
+<br>Politica-Quien-Que-Donde
+<br>AccesoRedes-Redes-Redes-LinuxServers
+<br>AccesoAlmacenamiento-Almacenamiento-Almacenamiento-LinuxServers
+<br>AccesoAplicaciones-Aplicaciones-Aplicaciones-LinuxServers
+<br>AccesoSoporte-Soporte-(Todos los grupos de comandos)-Todos
 
 <br><a href="idm05">- Apóyese en la siguiente documentación</a>
 <br><a href="idm06">- Apóyese en la siguiente documentación</a>
