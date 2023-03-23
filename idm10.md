@@ -130,4 +130,19 @@ Tomando como referencia los grupos del ejercicio anterior, cree la siguiente est
 <br>Implemente en su equipo node (192.168.100.30+X) el servicio VSFTP para que solo un usuario del idm pueda acceder solo al servicio vsftpd
 <br><a href="idm07">- Apóyese en la siguiente documentación</a>
 
+<br><strong>Cree la siguiente acción de auditoria:</strong>
+<br>Instale el aplicativo zip en su equipo cliente (192.168.100.20+X)
+<br>Audite el binario /usr/bin/zip de tal manera que pueda auditar la ejecución por parte de usuarios locales y del idm
+
+```
+$ mkdir folder
+$ touch folder/file01
+$ touch folder/file02
+$ touch folder/file03
+$ zip -r folder.zip folder
+```
+
+
+<br><a href="idm08">- Apóyese en la siguiente documentación</a>
+
 <p><br><a href="idm">volver</a></p>
