@@ -87,8 +87,36 @@ Tomando como referencia los grupos del ejercicio anterior, cree la siguiente est
 <br><a href="idm05">- Apóyese en la siguiente documentación</a>
 <br><a href="idm06">- Apóyese en la siguiente documentación</a>
 
+<br><strong>Cree las siguientes políticas de contraseña:</strong>
+
+<br><strong>Para los de soporte<strong>
+<br>Vida máxima (días): 90
+<br>Vida mínima (horas): 1
+<br>Tamaño del historial (number of passwords): 0
+<br>Clases de caracteres: 0
+<br>Longitud mínima: 8
+<br>Número máximo de fallas: 6
+<br>Falló reajuste de intervalo (seconds): 60
+<br>Duración de bloqueo (seconds): 600
+
+<br><strong>Para todos los demas<strong>
+<br>Vida máxima (días): 60
+<br>Vida mínima (horas): 1
+<br>Tamaño del historial (number of passwords): 0
+<br>Clases de caracteres: 0
+<br>Longitud mínima: 8
+<br>Número máximo de fallas: 6
+<br>Falló reajuste de intervalo (seconds): 60
+<br>Duración de bloqueo (seconds): 450
+
+<br>Se asume que la política de contraseñas para soporte tiene prioridad sobre los administradores de red
+
+<br><a href="idm07">- Apóyese en la siguiente documentación</a>
 
 
-
+<br><strong>Aplique los HBAC para:</strong>
+<br>El grupo soporte pueda tener acceso a todos los servidores para los servicios basicos de logueo remoto(ssh, login, bash y los que crea necesario)
+<br>Implemente en su equipo node (192.168.100.30+X) el servicio VSFTP para que solo un usuario del idm pueda acceder solo al servicio vsftpd
+<br><a href="idm07">- Apóyese en la siguiente documentación</a>
 
 <p><br><a href="idm">volver</a></p>
