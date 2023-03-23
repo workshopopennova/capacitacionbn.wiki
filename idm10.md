@@ -150,4 +150,11 @@ $ zip -r folder.zip folder
 <br>Los equipos idm y client (192.168.100.10+X y 192.168.100.20+X) seran clientes syslog
 <br><a href="idm08">- Apóyese en la siguiente documentación</a>
 
+<br><strong>Operaciones de mantenimiento:</strong>
+<br>Usando la linea de comandos, resetee la clave de admin asumiendo que desconoce esa clave
+<br>Realice un respaldo de su plataforma IDM
+<br>Actualice su plataforma IDM de la versión de rhel 8.2 a 8.3
+<br><a href="idm09">- Apóyese en la siguiente documentación</a>
+
+
 <p><br><a href="idm">volver</a></p>
