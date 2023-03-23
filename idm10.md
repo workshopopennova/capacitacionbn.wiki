@@ -143,7 +143,9 @@ $ touch folder/file03
 $ zip -r folder.zip folder
 ```
 
-
 <br><a href="idm08">- Apóyese en la siguiente documentación</a>
 
+<br><strong>Implemente el sistema syslog:</strong>
+<br>El equipo node (192.168.100.20+X) sera el syslog server con rotación de logs cada 3 semanas a través del protocolo UDP
+<br>Los equipos idm y client (192.168.100.10+X y 192.168.100.20+X) seran clientes syslog
 <p><br><a href="idm">volver</a></p>
