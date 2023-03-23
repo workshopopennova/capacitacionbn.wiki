@@ -89,7 +89,7 @@ Tomando como referencia los grupos del ejercicio anterior, cree la siguiente est
 
 <br><strong>Cree las siguientes políticas de contraseña:</strong>
 
-<br><strong>Para los de soporte<strong>
+<br><strong>Para los de soporte</strong>
 <br>Vida máxima (días): 90
 <br>Vida mínima (horas): 1
 <br>Tamaño del historial (number of passwords): 0
@@ -99,7 +99,18 @@ Tomando como referencia los grupos del ejercicio anterior, cree la siguiente est
 <br>Falló reajuste de intervalo (seconds): 60
 <br>Duración de bloqueo (seconds): 600
 
-<br><strong>Para todos los demas<strong>
+<br><strong>Para los administradores de red</strong>
+<br>Vida máxima (días): 45
+<br>Vida mínima (horas): 1
+<br>Tamaño del historial (number of passwords): 0
+<br>Clases de caracteres: 0
+<br>Longitud mínima: 8
+<br>Número máximo de fallas: 6
+<br>Falló reajuste de intervalo (seconds): 60
+<br>Duración de bloqueo (seconds): 900
+
+
+<br><strong>Para todos los demas</strong>
 <br>Vida máxima (días): 60
 <br>Vida mínima (horas): 1
 <br>Tamaño del historial (number of passwords): 0
