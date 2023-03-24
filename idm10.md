@@ -126,6 +126,7 @@ Tomando como referencia los grupos del ejercicio anterior, cree la siguiente est
 
 
 <br><strong>Aplique los HBAC para:</strong>
+<br>Deshabilite las 2 políticas de HBAC default
 <br>El grupo soporte pueda tener acceso a todos los servidores para los servicios basicos de logueo remoto(ssh, login, bash y los que crea necesario)
 <br>Implemente en su equipo node (192.168.100.30+X) el servicio VSFTP para que solo un usuario del idm pueda acceder solo al servicio vsftpd
 <br><a href="idm07">- Apóyese en la siguiente documentación</a>
